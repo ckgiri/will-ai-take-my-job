@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 23 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -36,35 +36,37 @@ Six facts, all checked in December 2026:
 
 ## Find your job
 
-**Job forecast** is how much the US government expects the number of jobs to change from 2025 to 2035. The average for all jobs is +3%.
+Click your job to see the details.
+
+**Forecast** is how much the US government expects the number of jobs to change from 2025 to 2035. The average for all jobs is +3%.
 
 **AI use rank** comes from a Microsoft study of real AI chats. It ranks 785 jobs by how well AI fits their tasks. Number 1 fits best.
 
-| Job | Job forecast | AI use rank |
-|---|---|---|
-| 🔴 [Data entry clerk](#data-entry-clerk) | -26% | 70 |
-| 🔴 [Cashier](#cashier) | -6% | 97 |
-| 🔴 [Bookkeeping clerk](#bookkeeping-clerk) | -6% | 170 |
-| 🔴 [Office assistant](#office-assistant) | -6% | 143 |
-| 🔴 [Journalist](#journalist) | -6% | 11 |
-| 🔴 [Customer service agent](#customer-service-agent) | -5% | 7 |
-| 🔴 [Graphic designer](#graphic-designer) | -2% | 196 |
-| 🟡 [Writer](#writer) | 0% | 3 |
-| 🟡 [Paralegal](#paralegal) | 0% | 668 |
-| 🟡 [High school teacher](#high-school-teacher) | 0% | 299 |
-| 🟡 [Translator](#translator) | +2% | 1 |
-| 🟢 [Truck driver](#truck-driver) | +4% | 412 |
-| 🟢 [Web developer](#web-developer) | +4% | 21 |
-| 🟢 [Accountant](#accountant) | +5% | 255 |
-| 🟢 [Lawyer](#lawyer) | +5% | 286 |
-| 🟢 [Nurse](#nurse) | +6% | 460 |
-| 🟢 [HR specialist](#hr-specialist) | +6% | 243 |
-| 🟢 [Plumber](#plumber) | +7% | 613 |
-| 🟢 [Marketing manager](#marketing-manager) | +7% | 266 |
-| 🟢 [Electrician](#electrician) | +9% | 371 |
-| 🟢 [Software developer](#software-developer) | +10% | 120 |
-| 🟢 [Home care aide](#home-care-aide) | +18% | 689 |
-| 🟢 [Data scientist](#data-scientist) | +35% | 19 |
+| Job | Forecast | Typical US pay | AI use rank |
+|---|---|---|---|
+| 🔴 [Data entry clerk](jobs.md#data-entry-clerk) | -26% | $41,340 | 70 |
+| 🔴 [Cashier](jobs.md#cashier) | -6% | $32,880 | 97 |
+| 🔴 [Bookkeeping clerk](jobs.md#bookkeeping-clerk) | -6% | $50,670 | 170 |
+| 🔴 [Office assistant](jobs.md#office-assistant) | -6% | $48,310 | 143 |
+| 🔴 [Journalist](jobs.md#journalist) | -6% | $62,200 | 11 |
+| 🔴 [Customer service agent](jobs.md#customer-service-agent) | -5% | $44,770 | 7 |
+| 🔴 [Graphic designer](jobs.md#graphic-designer) | -2% | $62,960 | 196 |
+| 🟡 [Writer](jobs.md#writer) | 0% | $76,910 | 3 |
+| 🟡 [Paralegal](jobs.md#paralegal) | 0% | $62,890 | 668 |
+| 🟡 [High school teacher](jobs.md#high-school-teacher) | 0% | $72,040 | 299 |
+| 🟡 [Translator](jobs.md#translator) | +2% | $60,170 | 1 |
+| 🟢 [Truck driver](jobs.md#truck-driver) | +4% | $58,640 | 412 |
+| 🟢 [Web developer](jobs.md#web-developer) | +4% | $92,650 | 21 |
+| 🟢 [Accountant](jobs.md#accountant) | +5% | $83,680 | 255 |
+| 🟢 [Lawyer](jobs.md#lawyer) | +5% | $159,670 | 286 |
+| 🟢 [Nurse](jobs.md#nurse) | +6% | $97,550 | 460 |
+| 🟢 [HR specialist](jobs.md#hr-specialist) | +6% | $75,940 | 243 |
+| 🟢 [Plumber](jobs.md#plumber) | +7% | $63,800 | 613 |
+| 🟢 [Marketing manager](jobs.md#marketing-manager) | +7% | $166,790 | 266 |
+| 🟢 [Electrician](jobs.md#electrician) | +9% | $63,190 | 371 |
+| 🟢 [Software developer](jobs.md#software-developer) | +10% | $135,980 | 120 |
+| 🟢 [Home care aide](jobs.md#home-care-aide) | +18% | $35,800 | 689 |
+| 🟢 [Data scientist](jobs.md#data-scientist) | +35% | $120,230 | 19 |
 
 🔴 shrinking · 🟡 slower than average · 🟢 growing faster than average
 
@@ -72,130 +74,7 @@ Six facts, all checked in December 2026:
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-## The 23 jobs
-
-The numbers have sources. The lines about tasks and next steps are our own plain-English view, so argue with them.
-
-### 🔴 Shrinking
-
-#### Data entry clerk
-- **AI already does:** reads forms, scans and invoices, and types the data in.
-- **Still needs a person:** odd cases, bad scans, and checking for mistakes.
-- **Next step:** move toward checking data, or learn the accounts or records work your data feeds into.
-
-#### Cashier
-- **Machines already do:** scanning and payment. The forecast blames self-checkout more than AI.
-- **Still needs a person:** age checks, refunds, upset customers and stopping theft.
-- **Next step:** ask for stock, supervisor or customer help duties. Shops will still need about 521,300 new cashiers a year, because many people leave.
-
-#### Bookkeeping clerk
-- **AI already does:** sorts expenses, matches payments and drafts reports.
-- **Still needs a person:** finding out why the numbers look wrong, and talking to the client.
-- **Next step:** accounting is close by and growing by 5%.
-
-#### Office assistant
-- **AI already does:** meeting notes, emails, scheduling and first drafts.
-- **Still needs a person:** knowing who matters, fixing surprises and keeping secrets.
-- **Next step:** look at medical offices. Medical secretary jobs are expected to grow by 5%.
-
-#### Journalist
-- **AI already does:** summaries, headlines, transcripts and simple reports.
-- **Still needs a person:** being there, finding sources, and answering for the facts.
-- **Next step:** build a subject you know better than anyone in your newsroom.
-
-#### Customer service agent
-- **AI already does:** simple questions, order status and password resets.
-- **Still needs a person:** angry, complicated or unusual cases. Klarna moved much of its support to AI, then [hired people again](https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396) because quality had dropped. AI still answers most of its chats.
-- **Next step:** ask for the difficult cases, or move to customer success or sales support.
-
-#### Graphic designer
-- **AI already does:** quick images, backgrounds, resizing and many first ideas.
-- **Still needs a person:** understanding the client, choosing the right idea and keeping a brand consistent.
-- **Next step:** learn design for apps and websites, which is expected to grow by 6%.
-
-### 🟡 Slower than average
-
-#### Writer
-- **AI already does:** product text, simple articles and first drafts. The US forecast says AI will reduce demand.
-- **Still needs a person:** real experience, interviews, opinions and a voice people trust.
-- **Next step:** write about what you have seen or done yourself, and offer editing of AI drafts.
-
-#### Paralegal
-- **AI already does:** searches documents, summarises cases and drafts standard papers.
-- **Still needs a person:** checking every citation, preparing for court and dealing with clients.
-- **Next step:** become the person who checks the AI's work. The low AI rank here may mislead, since US forecasters expect AI to limit this job.
-
-#### High school teacher
-- **AI already does:** lesson plans, quizzes and first-pass marking.
-- **Still needs a person:** running a classroom, noticing a struggling child and building trust.
-- **Next step:** use AI for the paperwork. The flat forecast comes mostly from fewer students.
-
-#### Translator
-- **AI already does:** everyday text, quickly and cheaply. This job ranks first of all 785.
-- **Still needs a person:** courts, hospitals, contracts, live events and books.
-- **Next step:** get certified in legal or medical work, where a mistake is expensive.
-
-### 🟢 Growing
-
-#### Truck driver
-- **AI already does:** route planning, and some driving on limited routes.
-- **Still needs a person:** city streets, loading, bad weather and breakdowns.
-- **Next step:** special licences, such as for dangerous goods, open more doors.
-
-#### Web developer
-- **AI already does:** simple sites, page layouts and common code.
-- **Still needs a person:** odd bugs, security, speed and working out what the client needs.
-- **Next step:** go beyond simple sites. The US forecast says AI may slow this job's growth.
-
-#### Accountant
-- **AI already does:** data sorting, first drafts and finding unusual entries.
-- **Still needs a person:** judgment, signing off, and advice on tax and business.
-- **Next step:** spend less time preparing numbers and more time explaining them.
-
-#### Lawyer
-- **AI already does:** research, contract review and first drafts.
-- **Still needs a person:** strategy, court, negotiation and taking responsibility.
-- **Next step:** check every AI citation yourself. AI tools can invent cases.
-
-#### Nurse
-- **AI already does:** notes, schedules and some early warnings.
-- **Still needs a person:** hands-on care, quick judgment and comfort.
-- **Next step:** consider further training. Nurse practitioner is the fastest-growing US job, at about 41%.
-
-#### HR specialist
-- **AI already does:** job adverts, CV sorting and answers to common questions.
-- **Still needs a person:** conflict, fairness, hard conversations and final hiring decisions.
-- **Next step:** learn how to spot unfair results from hiring tools.
-
-#### Plumber
-- **AI already does:** quotes, invoices and help with finding a fault.
-- **Still needs a person:** almost everything under the sink.
-- **Next step:** let AI do the office work, so you can take more jobs.
-
-#### Marketing manager
-- **AI already does:** ad text, images, reports and many test versions.
-- **Still needs a person:** choosing the strategy, the budget and what the brand will never say.
-- **Next step:** get good at proving which work brought in sales.
-
-#### Electrician
-- **AI already does:** paperwork, planning and looking up rules.
-- **Still needs a person:** safe wiring in real buildings, each one different.
-- **Next step:** solar is a strong extra skill. Solar installer is one of the fastest-growing US jobs.
-
-#### Software developer
-- **AI already does:** a lot of everyday code, tests and explanations.
-- **Still needs a person:** deciding what to build, reviewing, security and fixing live problems.
-- **Next step:** if you are new, show finished projects that real people use. Junior hiring is the weak spot.
-
-#### Home care aide
-- **AI already does:** visit notes, schedules and reminders.
-- **Still needs a person:** washing, lifting, cooking and company.
-- **Next step:** jobs are easy to find but pay is often low, so look for training that leads to nursing.
-
-#### Data scientist
-- **AI already does:** code, charts and first analysis.
-- **Still needs a person:** asking the right question and knowing when the data lies.
-- **Next step:** learn one industry deeply. The tools change, but knowing the business lasts.
+**Read more:** [the 23 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 
@@ -272,7 +151,7 @@ Yes. AI helped with research and drafting. Every number links to its source, so 
 - [Challenger job cuts report](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf): US layoffs and the reasons given (PDF, November 2026)
 - [Roadmap for Job Creation in the AI Economy](https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf): NITI Aayog on India (PDF, 2025)
 
-<sub>Our ranks come from sorting the scores in Microsoft's file. The office assistant forecast leaves out legal, medical and executive assistants. The web developer forecast leaves out interface designers. Last checked: 28 December 2026.</sub>
+<sub>Every job has its own source links on the [jobs page](jobs.md), with [notes about the numbers](jobs.md#about-the-numbers). Last checked: 28 December 2026.</sub>
 
 ## Help this page grow
 
