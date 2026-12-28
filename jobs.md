@@ -1,11 +1,11 @@
-# The 40 jobs, one by one
+# All the jobs, one by one
 
 [Back to the main page](README.md) · [Lost your job?](lost-your-job.md)
 
 ## Find your job by field
 
 **💼 Office and money**<br>
-🔴 [Data entry clerk](#data-entry-clerk) · 🔴 [Office assistant](#office-assistant) · 🔴 [Bookkeeping clerk](#bookkeeping-clerk) · 🔴 [Bank teller](#bank-teller) · 🟢 [Accountant](#accountant) · 🟡 [Financial advisor](#financial-advisor) · 🔴 [Insurance claims adjuster](#insurance-claims-adjuster) · 🟢 [HR specialist](#hr-specialist) · 🟢 [Project manager](#project-manager)
+🔴 [Data entry clerk](#data-entry-clerk) · 🔴 [Office assistant](#office-assistant) · 🔴 [Bookkeeping clerk](#bookkeeping-clerk) · 🔴 [Bank teller](#bank-teller) · 🟢 [Accountant](#accountant) · 🟡 [Financial advisor](#financial-advisor) · 🔴 [Insurance claims adjuster](#insurance-claims-adjuster) · 🟢 [HR specialist](#hr-specialist) · 🟢 [Project manager](#project-manager) · 🔴 [Receptionist](#receptionist)
 
 **💻 Technology**<br>
 🔴 [Computer programmer](#computer-programmer) · 🟢 [Web developer](#web-developer) · 🟢 [Software developer](#software-developer) · 🟢 [Cybersecurity analyst](#cybersecurity-analyst) · 🟢 [Data scientist](#data-scientist)
@@ -56,7 +56,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Handles bad scans and strange cases, and catches mistakes.
 - 👉 **Your next step:** Move toward checking data. Or learn the accounts or records work that your data feeds into.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Telemarketer
 
@@ -74,7 +74,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Handles doubts, builds trust and closes bigger sales.
 - 👉 **Your next step:** Move to sales for business customers, or to looking after existing customers.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/emp/tables/fastest-declining-occupations.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/emp/tables/fastest-declining-occupations.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Bank teller
 
@@ -92,7 +92,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Helps with fraud, big life events and customers who find apps hard.
 - 👉 **Your next step:** Learn loans, fraud checks or small business banking while you still have the job.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Computer programmer
 
@@ -110,7 +110,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Understands old systems, tests the result and fixes what breaks.
 - 👉 **Your next step:** Move toward [software developer](#software-developer) work: design, reviews and talking to users.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Cashier
 
@@ -128,7 +128,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Checks ages, handles refunds, calms upset customers and prevents theft.
 - 👉 **Your next step:** Ask for stock, supervisor or customer help duties. They are good steps to a better-paid job.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/cashiers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/cashiers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Bookkeeping clerk
 
@@ -146,7 +146,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Finds out why a number looks wrong, and explains it to the client.
 - 👉 **Your next step:** Look at accounting. It is close to your work and expected to grow by 5%.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Office assistant
 
@@ -164,7 +164,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Knows who matters, fixes surprises and keeps secrets.
 - 👉 **Your next step:** Look at medical offices, or take on event, project or budget work.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Journalist
 
@@ -182,7 +182,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Goes to the place, finds sources and answers for the facts.
 - 👉 **Your next step:** Know one subject better than anyone else in your newsroom.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/reporters-correspondents-and-broadcast-news-analysts.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/reporters-correspondents-and-broadcast-news-analysts.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Insurance claims adjuster
 
@@ -200,7 +200,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Visits the site, spots fraud and talks to people on a bad day.
 - 👉 **Your next step:** Learn large, disputed or disaster claims, where judgment matters most.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Customer service agent
 
@@ -218,7 +218,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Helps angry customers and solves unusual problems.
 - 👉 **Your next step:** Ask for the difficult cases. Then look at customer success or sales support.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Medical transcriptionist
 
@@ -236,7 +236,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Catches wrong drug names, wrong doses and missing words.
 - 👉 **Your next step:** Look at medical records or medical coding, or work that checks AI notes.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/medical-transcriptionists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/medical-transcriptionists.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Graphic designer
 
@@ -254,7 +254,25 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Understands the client, picks the right idea and keeps a brand consistent.
 - 👉 **Your next step:** Learn design for apps and websites. Those jobs are expected to grow by 6%.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
+### Receptionist
+
+**Booking and routine calls go to software. A friendly face still matters.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -2% | $38,010 | 105,100 | 176 of 785 |
+
+**Why:** Many companies now use websites and apps for the questions people used to ask at the desk.
+
+**What research shows:** This job ranks 176 of 785 in the [Microsoft study](https://github.com/microsoft/working-with-ai). It fits AI chat tools better than most jobs, but not as well as customer service, which ranks 7.
+
+- 🤖 **What AI already does:** Answers simple calls, books visits and sends reminders.
+- 🙋 **What a person still does:** Welcomes people, calms worried visitors and handles surprises.
+- 👉 **Your next step:** Look at clinics and hospitals, or learn office management.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Editor
 
@@ -272,7 +290,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Decides what is worth publishing, checks facts and protects the writer's voice.
 - 👉 **Your next step:** Offer fact checking and full rewrites of AI drafts, on top of proofreading.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/editors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/editors.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ## 🟡 Slower than average
 
@@ -292,7 +310,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Brings real experience, interviews, opinions and a voice people trust.
 - 👉 **Your next step:** Write about things you have seen or done yourself. Offer to edit AI drafts too.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Paralegal
 
@@ -310,7 +328,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Checks every source, prepares for court and deals with clients.
 - 👉 **Your next step:** Become the person who checks the work of the AI.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### High school teacher
 
@@ -328,7 +346,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Runs the class, notices a struggling child and builds trust.
 - 👉 **Your next step:** Use AI for planning and worksheets, and spend the saved time with students.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Shop sales assistant
 
@@ -346,7 +364,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Shows the product, reads the customer and solves problems on the spot.
 - 👉 **Your next step:** Learn products that need advice, such as phones, furniture or beauty. Then aim for team leader.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/retail-sales-workers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/retail-sales-workers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Primary school teacher
 
@@ -364,7 +382,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Teaches reading, calms a class and notices when a child needs help.
 - 👉 **Your next step:** Use AI for planning. Extra training in special needs or languages can set you apart.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Financial advisor
 
@@ -382,7 +400,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Listens, calms clients in bad markets and takes responsibility.
 - 👉 **Your next step:** Focus on hard moments: retirement, divorce, inheritance and selling a business.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Translator
 
@@ -400,7 +418,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Works in courts and hospitals, and on contracts, live events and books.
 - 👉 **Your next step:** Get certified in legal or medical work, where a mistake is expensive.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Real estate agent
 
@@ -418,7 +436,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Shows homes, knows the area and negotiates the price.
 - 👉 **Your next step:** Know one area better than any website does.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ## 🟢 Average or faster
 
@@ -438,7 +456,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Handles city streets, loading, bad weather and breakdowns.
 - 👉 **Your next step:** Get a special licence, such as for dangerous goods. Local routes may be safer than long ones.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Web developer
 
@@ -456,7 +474,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Finds odd bugs, keeps sites safe and fast, and works out what the client needs.
 - 👉 **Your next step:** Go beyond simple sites. Learn security, speed, online shops or accessibility.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Doctor
 
@@ -474,7 +492,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Examines, decides, explains bad news and carries the responsibility.
 - 👉 **Your next step:** Try an AI note tool your hospital has approved, and check every note.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Accountant
 
@@ -492,7 +510,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Uses judgment, signs off, and gives advice on tax and business.
 - 👉 **Your next step:** Spend less time preparing numbers and more time explaining them.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Lawyer
 
@@ -510,7 +528,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Plans the case, argues in court, negotiates and takes responsibility.
 - 👉 **Your next step:** Use AI for speed, and check every case it mentions yourself.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/lawyers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/lawyers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Pharmacist
 
@@ -528,7 +546,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Makes the final safety check and advises worried patients.
 - 👉 **Your next step:** Look at hospital or clinic work, where you advise doctors and patients directly.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/pharmacists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/pharmacists.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Nurse
 
@@ -546,7 +564,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Gives hands-on care, makes quick decisions and comforts people.
 - 👉 **Your next step:** Think about more training. Nurse practitioner is the [fastest-growing US job](https://www.bls.gov/ooh/fastest-growing.htm), at about 41%.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/registered-nurses.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/registered-nurses.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### HR specialist
 
@@ -564,7 +582,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Handles conflict, fairness, hard talks and final hiring decisions.
 - 👉 **Your next step:** Learn how to check hiring tools for unfair results. Few people can do this.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Civil engineer
 
@@ -582,7 +600,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Visits the site, judges the risk and signs for safety.
 - 👉 **Your next step:** Get your professional licence. AI cannot sign for a bridge.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Plumber
 
@@ -600,7 +618,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Does almost everything under the sink.
 - 👉 **Your next step:** Let AI do the office work, so you can take more jobs.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Marketing manager
 
@@ -618,7 +636,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Chooses the plan, the budget and what the brand will never say.
 - 👉 **Your next step:** Get good at proving which work brought in sales.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Project manager
 
@@ -636,7 +654,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Settles arguments, makes trade-offs and keeps promises realistic.
 - 👉 **Your next step:** Know the subject of your projects well. Managers who only pass on updates are easier to replace.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Market research analyst
 
@@ -654,7 +672,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Asks the right people the right questions, and tells the company what to do.
 - 👉 **Your next step:** Get good at talking to real customers. AI only knows what is already written down.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Cook
 
@@ -672,7 +690,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Tastes, adjusts, moves fast and works in a small, hot kitchen.
 - 👉 **Your next step:** Learn food costs and running a team. That is the way to head cook.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/food-preparation-and-serving/cooks.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/food-preparation-and-serving/cooks.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Electrician
 
@@ -690,7 +708,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Does safe wiring in real buildings, each one different.
 - 👉 **Your next step:** Add solar or data center skills. Solar installer is one of the [fastest-growing US jobs](https://www.bls.gov/ooh/fastest-growing.htm).
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Software developer
 
@@ -708,7 +726,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Decides what to build, reviews code, keeps it safe and fixes live problems.
 - 👉 **Your next step:** If you are new, show finished projects that real people use. Learn to review AI code well.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Home care aide
 
@@ -726,7 +744,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Washes, lifts, cooks and keeps people company.
 - 👉 **Your next step:** Look for an employer that pays for training toward nursing.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Cybersecurity analyst
 
@@ -744,7 +762,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Investigates real attacks, decides what to shut down and explains the risk.
 - 👉 **Your next step:** Build a home lab, and learn how to protect AI systems too.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Data scientist
 
@@ -762,7 +780,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 🙋 **What a person still does:** Asks the right question and knows when the data is misleading.
 - 👉 **Your next step:** Learn one industry deeply. Tools change, but knowing the business lasts.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/math/data-scientists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/math/data-scientists.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ---
 
