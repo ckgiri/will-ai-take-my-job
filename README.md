@@ -1,8 +1,8 @@
-<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 43 jobs, real numbers, and what to do next" width="100%"></h1>
+<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 44 jobs, real numbers, and what to do next" width="100%"></h1>
 
 <p align="center">
   <b>You have probably asked this question late at night. Here is a calm answer, with real numbers.</b><br>
-  43 jobs, what AI already does in each one, what still needs a person, and what to do next.
+  44 jobs, what AI already does in each one, what still needs a person, and what to do next.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 43 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 44 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -58,6 +58,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 | 🔴 [Graphic designer](jobs.md#graphic-designer) | -2% | $62,960 | 196 |
 | 🔴 [Receptionist](jobs.md#receptionist) | -2% | $38,010 | 176 |
 | 🔴 [Editor](jobs.md#editor) | -1% | $77,920 | 16 |
+| 🔴 [Photographer](jobs.md#photographer) | -1% | $44,660 | 166 |
 | 🟡 [Writer](jobs.md#writer) | 0% | $76,910 | 3 |
 | 🟡 [Paralegal](jobs.md#paralegal) | 0% | $62,890 | 668 |
 | 🟡 [High school teacher](jobs.md#high-school-teacher) | 0% | $72,040 | 299 |
@@ -94,7 +95,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-**Read more:** [the 43 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 44 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 

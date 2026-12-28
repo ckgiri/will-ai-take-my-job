@@ -11,7 +11,7 @@
 🔴 [Computer programmer](#computer-programmer) · 🟢 [Web developer](#web-developer) · 🟢 [Software developer](#software-developer) · 🟢 [Cybersecurity analyst](#cybersecurity-analyst) · 🟢 [Data scientist](#data-scientist) · 🟢 [Software tester](#software-tester)
 
 **✍️ Words, media and design**<br>
-🟡 [Writer](#writer) · 🔴 [Editor](#editor) · 🔴 [Journalist](#journalist) · 🟡 [Translator](#translator) · 🔴 [Graphic designer](#graphic-designer)
+🟡 [Writer](#writer) · 🔴 [Editor](#editor) · 🔴 [Journalist](#journalist) · 🟡 [Translator](#translator) · 🔴 [Graphic designer](#graphic-designer) · 🔴 [Photographer](#photographer)
 
 **🛒 Sales and customers**<br>
 🔴 [Cashier](#cashier) · 🟡 [Shop sales assistant](#shop-sales-assistant) · 🔴 [Customer service agent](#customer-service-agent) · 🔴 [Telemarketer](#telemarketer) · 🟡 [Real estate agent](#real-estate-agent) · 🟢 [Marketing manager](#marketing-manager) · 🟢 [Market research analyst](#market-research-analyst) · 🟡 [Travel agent](#travel-agent)
@@ -291,6 +291,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 👉 **Your next step:** Offer fact checking and full rewrites of AI drafts, on top of proofreading.
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/editors.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
+### Photographer
+
+**Stock photos are under pressure. Real moments still need someone there.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -1% | $44,660 | 10,700 | 166 of 785 |
+
+**Why:** All the openings come from people leaving. Work for self-employed photographers looks a little better.
+
+**What research shows:** After AI image tools arrived, job posts for making images fell by 17% in a [study of online freelance work](https://spiral.imperial.ac.uk/entities/publication/88113a91-b994-4717-8526-dadac657f1cb).
+
+- 🤖 **What AI already does:** Edits photos, removes backgrounds and makes generic pictures.
+- 🙋 **What a person still does:** Captures weddings, news, people and real products.
+- 👉 **Your next step:** Focus on events and people, and add short video.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/photographers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ## 🟡 Slower than average
 
