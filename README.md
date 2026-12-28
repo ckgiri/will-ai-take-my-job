@@ -1,8 +1,8 @@
-<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 44 jobs, real numbers, and what to do next" width="100%"></h1>
+<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 45 jobs, real numbers, and what to do next" width="100%"></h1>
 
 <p align="center">
   <b>You have probably asked this question late at night. Here is a calm answer, with real numbers.</b><br>
-  44 jobs, what AI already does in each one, what still needs a person, and what to do next.
+  45 jobs, what AI already does in each one, what still needs a person, and what to do next.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 44 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 45 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -68,6 +68,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 | 🟡 [Financial advisor](jobs.md#financial-advisor) | +1% | $105,070 | 20 |
 | 🟡 [Translator](jobs.md#translator) | +2% | $60,170 | 1 |
 | 🟡 [Real estate agent](jobs.md#real-estate-agent) | +2% | $57,400 | 129 |
+| 🟢 [Radiologist](jobs.md#radiologist) | +3% | $420,860 | 400 |
 | 🟢 [Truck driver](jobs.md#truck-driver) | +4% | $58,640 | 412 |
 | 🟢 [Web developer](jobs.md#web-developer) | +4% | $92,650 | 21 |
 | 🟢 [Doctor](jobs.md#doctor) | +4% | $275,930 | 334 |
@@ -95,7 +96,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-**Read more:** [the 44 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 45 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 

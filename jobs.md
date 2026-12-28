@@ -17,7 +17,7 @@
 🔴 [Cashier](#cashier) · 🟡 [Shop sales assistant](#shop-sales-assistant) · 🔴 [Customer service agent](#customer-service-agent) · 🔴 [Telemarketer](#telemarketer) · 🟡 [Real estate agent](#real-estate-agent) · 🟢 [Marketing manager](#marketing-manager) · 🟢 [Market research analyst](#market-research-analyst) · 🟡 [Travel agent](#travel-agent)
 
 **🩺 Health and care**<br>
-🟢 [Doctor](#doctor) · 🟢 [Nurse](#nurse) · 🟢 [Pharmacist](#pharmacist) · 🔴 [Medical transcriptionist](#medical-transcriptionist) · 🟢 [Home care aide](#home-care-aide)
+🟢 [Doctor](#doctor) · 🟢 [Nurse](#nurse) · 🟢 [Pharmacist](#pharmacist) · 🔴 [Medical transcriptionist](#medical-transcriptionist) · 🟢 [Home care aide](#home-care-aide) · 🟢 [Radiologist](#radiologist)
 
 **📚 Teaching and law**<br>
 🟡 [Primary school teacher](#primary-school-teacher) · 🟡 [High school teacher](#high-school-teacher) · 🟢 [Lawyer](#lawyer) · 🟡 [Paralegal](#paralegal)
@@ -475,6 +475,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ## 🟢 Average or faster
+
+### Radiologist
+
+**The most famous wrong guess about AI and jobs.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +3% | $420,860 | 700 | 400 of 785 |
+
+**Why:** More people need scans every year, so demand keeps up even as AI makes the work faster.
+
+**What research shows:** In 2016, AI pioneer Geoffrey Hinton said radiologists would soon not be needed. Since then, the team at the Mayo Clinic has [grown by 55%](https://www.mayoclinicplatform.org/?p=6757), to more than 400 radiologists.
+
+- 🤖 **What AI already does:** Marks possible problems on scans and sorts urgent cases first.
+- 🙋 **What a person still does:** Makes the final call, talks to other doctors and carries the responsibility.
+- 👉 **Your next step:** Learn to work with AI scan tools, and know where they fail.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Truck driver
 
