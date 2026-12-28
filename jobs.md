@@ -23,7 +23,7 @@
 🟡 [Primary school teacher](#primary-school-teacher) · 🟡 [High school teacher](#high-school-teacher) · 🟢 [Lawyer](#lawyer) · 🟡 [Paralegal](#paralegal)
 
 **🔧 Hands-on work**<br>
-🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer) · 🟢 [Delivery driver](#delivery-driver) · 🟢 [Carpenter](#carpenter)
+🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer) · 🟢 [Delivery driver](#delivery-driver) · 🟢 [Carpenter](#carpenter) · 🟢 [Car mechanic](#car-mechanic)
 
 🔴 shrinking · 🟡 slower than average · 🟢 average or faster
 
@@ -619,6 +619,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 👉 **Your next step:** Look at hospital or clinic work, where you advise doctors and patients directly.
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/pharmacists.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
+### Car mechanic
+
+**AI can suggest the fault. Someone still has to fix the car.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +5% | $50,620 | 66,200 | 449 of 785 |
+
+**Why:** About 40,900 more jobs are expected in ten years.
+
+**What research shows:** This job ranks 449 of 785 in the [Microsoft study](https://github.com/microsoft/working-with-ai). US car dealers pay more than the average garage, with typical pay of $59,920.
+
+- 🤖 **What AI already does:** Reads error codes and suggests likely faults.
+- 🙋 **What a person still does:** Listens, tests, takes things apart and repairs them.
+- 👉 **Your next step:** Learn electric cars and car electronics. Fewer mechanics know them.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Nurse
 
