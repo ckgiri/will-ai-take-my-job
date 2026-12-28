@@ -446,8 +446,14 @@ Yes. AI helped with research and drafting. Every number links to its source, so 
 
 Is your job missing, or is something wrong? [Tell us](https://github.com/ckgiri/will-ai-take-my-job/issues). People who do the job know it best.
 
-If this page helped, give it a star and send it to a friend who is worried about the same thing.
-
 ## License
 
 [MIT](LICENSE). This is an independent project. It is general information and cannot replace legal, tax or career advice.
+
+---
+
+<p align="center">
+  <b>Did this page help you?</b><br>
+  Please <a href="https://github.com/ckgiri/will-ai-take-my-job">give it a star ⭐</a> at the top of the page. It is free, and it helps other worried people find it.<br>
+  Know someone who is asking the same question? Send them the link.
+</p>

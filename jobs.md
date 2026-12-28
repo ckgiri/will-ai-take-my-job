@@ -1065,3 +1065,5 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - Forecasts, openings and US pay are US numbers. Other countries may be very different.
 
 Last checked: 28 December 2026. Is something wrong, or is your job missing? [Tell us](https://github.com/ckgiri/will-ai-take-my-job/issues).
+
+**Did this help?** Please [give it a star ⭐](https://github.com/ckgiri/will-ai-take-my-job). It helps other people find it.
