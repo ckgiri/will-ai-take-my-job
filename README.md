@@ -1,8 +1,8 @@
-<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 23 jobs, real numbers, and what to do next" width="100%"></h1>
+<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 40 jobs, real numbers, and what to do next" width="100%"></h1>
 
 <p align="center">
   <b>You have probably asked this question late at night. Here is a calm answer, with real numbers.</b><br>
-  23 jobs, what AI already does in each one, what still needs a person, and what to do next.
+  40 jobs, what AI already does in each one, what still needs a person, and what to do next.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 23 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 40 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -36,7 +36,7 @@ Six facts, all checked in December 2026:
 
 ## Find your job
 
-Click your job to see the details.
+Click your job to see the details, or [browse by field](jobs.md#find-your-job-by-field).
 
 **Forecast** is how much the US government expects the number of jobs to change from 2025 to 2035. The average for all jobs is +3%.
 
@@ -45,36 +45,53 @@ Click your job to see the details.
 | Job | Forecast | Typical US pay | AI use rank |
 |---|---|---|---|
 | 🔴 [Data entry clerk](jobs.md#data-entry-clerk) | -26% | $41,340 | 70 |
+| 🔴 [Telemarketer](jobs.md#telemarketer) | -21% | $35,450 | 8 |
+| 🔴 [Bank teller](jobs.md#bank-teller) | -13% | $43,030 | 159 |
+| 🔴 [Computer programmer](jobs.md#computer-programmer) | -7% | $100,390 | 81 |
 | 🔴 [Cashier](jobs.md#cashier) | -6% | $32,880 | 97 |
 | 🔴 [Bookkeeping clerk](jobs.md#bookkeeping-clerk) | -6% | $50,670 | 170 |
 | 🔴 [Office assistant](jobs.md#office-assistant) | -6% | $48,310 | 143 |
 | 🔴 [Journalist](jobs.md#journalist) | -6% | $62,200 | 11 |
+| 🔴 [Insurance claims adjuster](jobs.md#insurance-claims-adjuster) | -6% | $78,020 | 228 |
 | 🔴 [Customer service agent](jobs.md#customer-service-agent) | -5% | $44,770 | 7 |
+| 🔴 [Medical transcriptionist](jobs.md#medical-transcriptionist) | -4% | $40,410 | 572 |
 | 🔴 [Graphic designer](jobs.md#graphic-designer) | -2% | $62,960 | 196 |
+| 🔴 [Editor](jobs.md#editor) | -1% | $77,920 | 16 |
 | 🟡 [Writer](jobs.md#writer) | 0% | $76,910 | 3 |
 | 🟡 [Paralegal](jobs.md#paralegal) | 0% | $62,890 | 668 |
 | 🟡 [High school teacher](jobs.md#high-school-teacher) | 0% | $72,040 | 299 |
+| 🟡 [Shop sales assistant](jobs.md#shop-sales-assistant) | 0% | $35,560 | 94 |
+| 🟡 [Primary school teacher](jobs.md#primary-school-teacher) | 0% | $63,820 | 267 |
+| 🟡 [Financial advisor](jobs.md#financial-advisor) | +1% | $105,070 | 20 |
 | 🟡 [Translator](jobs.md#translator) | +2% | $60,170 | 1 |
+| 🟡 [Real estate agent](jobs.md#real-estate-agent) | +2% | $57,400 | 129 |
 | 🟢 [Truck driver](jobs.md#truck-driver) | +4% | $58,640 | 412 |
 | 🟢 [Web developer](jobs.md#web-developer) | +4% | $92,650 | 21 |
+| 🟢 [Doctor](jobs.md#doctor) | +4% | $275,930 | 334 |
 | 🟢 [Accountant](jobs.md#accountant) | +5% | $83,680 | 255 |
 | 🟢 [Lawyer](jobs.md#lawyer) | +5% | $159,670 | 286 |
+| 🟢 [Pharmacist](jobs.md#pharmacist) | +5% | $140,910 | 119 |
 | 🟢 [Nurse](jobs.md#nurse) | +6% | $97,550 | 460 |
 | 🟢 [HR specialist](jobs.md#hr-specialist) | +6% | $75,940 | 243 |
+| 🟢 [Civil engineer](jobs.md#civil-engineer) | +6% | $100,840 | 232 |
 | 🟢 [Plumber](jobs.md#plumber) | +7% | $63,800 | 613 |
 | 🟢 [Marketing manager](jobs.md#marketing-manager) | +7% | $166,790 | 266 |
+| 🟢 [Project manager](jobs.md#project-manager) | +7% | $102,320 | 278 |
+| 🟢 [Market research analyst](jobs.md#market-research-analyst) | +7% | $78,760 | 26 |
+| 🟢 [Cook](jobs.md#cook) | +7% | $36,640 | 307 |
 | 🟢 [Electrician](jobs.md#electrician) | +9% | $63,190 | 371 |
 | 🟢 [Software developer](jobs.md#software-developer) | +10% | $135,980 | 120 |
 | 🟢 [Home care aide](jobs.md#home-care-aide) | +18% | $35,800 | 689 |
+| 🟢 [Cybersecurity analyst](jobs.md#cybersecurity-analyst) | +21% | $129,180 | 205 |
 | 🟢 [Data scientist](jobs.md#data-scientist) | +35% | $120,230 | 19 |
 
-🔴 shrinking · 🟡 slower than average · 🟢 growing faster than average
+🔴 shrinking · 🟡 slower than average · 🟢 average or faster
 
 **The surprise:** a job where AI fits well is not always a shrinking job. Data scientists rank 19 for AI and are among the fastest-growing jobs. Microsoft's researchers also say their ranking [does not show which jobs will be replaced](https://www.microsoft.com/en-us/research/blog/applicability-vs-job-displacement-further-notes-on-our-recent-research-on-ai-and-occupations/).
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-**Read more:** [the 23 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 40 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 

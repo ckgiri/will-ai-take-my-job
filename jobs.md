@@ -1,21 +1,40 @@
-# The 23 jobs, one by one
+# The 40 jobs, one by one
 
 [Back to the main page](README.md) · [Lost your job?](lost-your-job.md)
 
-**How to read each job**
+## Find your job by field
+
+**💼 Office and money**<br>
+🔴 [Data entry clerk](#data-entry-clerk) · 🔴 [Office assistant](#office-assistant) · 🔴 [Bookkeeping clerk](#bookkeeping-clerk) · 🔴 [Bank teller](#bank-teller) · 🟢 [Accountant](#accountant) · 🟡 [Financial advisor](#financial-advisor) · 🔴 [Insurance claims adjuster](#insurance-claims-adjuster) · 🟢 [HR specialist](#hr-specialist) · 🟢 [Project manager](#project-manager)
+
+**💻 Technology**<br>
+🔴 [Computer programmer](#computer-programmer) · 🟢 [Web developer](#web-developer) · 🟢 [Software developer](#software-developer) · 🟢 [Cybersecurity analyst](#cybersecurity-analyst) · 🟢 [Data scientist](#data-scientist)
+
+**✍️ Words, media and design**<br>
+🟡 [Writer](#writer) · 🔴 [Editor](#editor) · 🔴 [Journalist](#journalist) · 🟡 [Translator](#translator) · 🔴 [Graphic designer](#graphic-designer)
+
+**🛒 Sales and customers**<br>
+🔴 [Cashier](#cashier) · 🟡 [Shop sales assistant](#shop-sales-assistant) · 🔴 [Customer service agent](#customer-service-agent) · 🔴 [Telemarketer](#telemarketer) · 🟡 [Real estate agent](#real-estate-agent) · 🟢 [Marketing manager](#marketing-manager) · 🟢 [Market research analyst](#market-research-analyst)
+
+**🩺 Health and care**<br>
+🟢 [Doctor](#doctor) · 🟢 [Nurse](#nurse) · 🟢 [Pharmacist](#pharmacist) · 🔴 [Medical transcriptionist](#medical-transcriptionist) · 🟢 [Home care aide](#home-care-aide)
+
+**📚 Teaching and law**<br>
+🟡 [Primary school teacher](#primary-school-teacher) · 🟡 [High school teacher](#high-school-teacher) · 🟢 [Lawyer](#lawyer) · 🟡 [Paralegal](#paralegal)
+
+**🔧 Hands-on work**<br>
+🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer)
+
+🔴 shrinking · 🟡 slower than average · 🟢 average or faster
+
+## How to read each job
 
 - **Forecast:** how much the US expects the number of jobs to change from 2025 to 2035. The average is +3%.
 - **Typical pay:** US median pay for a year, May 2025. Half of workers earn more, half earn less.
 - **Openings:** expected openings each year in the US. Most come from people who leave or retire.
 - **AI use rank:** how well AI chat tools fit the job, out of 785 jobs. Number 1 fits best. It does not show who will be replaced.
 
-The numbers and studies have links. The three lines at the end of each job are our own plain-English view.
-
-**🔴 Shrinking:** [Data entry clerk](#data-entry-clerk) · [Cashier](#cashier) · [Bookkeeping clerk](#bookkeeping-clerk) · [Office assistant](#office-assistant) · [Journalist](#journalist) · [Customer service agent](#customer-service-agent) · [Graphic designer](#graphic-designer)
-
-**🟡 Slower than average:** [Writer](#writer) · [Paralegal](#paralegal) · [High school teacher](#high-school-teacher) · [Translator](#translator)
-
-**🟢 Growing:** [Truck driver](#truck-driver) · [Web developer](#web-developer) · [Accountant](#accountant) · [Lawyer](#lawyer) · [Nurse](#nurse) · [HR specialist](#hr-specialist) · [Plumber](#plumber) · [Marketing manager](#marketing-manager) · [Electrician](#electrician) · [Software developer](#software-developer) · [Home care aide](#home-care-aide) · [Data scientist](#data-scientist)
+The numbers and studies have links. The bold answer at the top and the three lines at the end of each job are our own plain-English view.
 
 ---
 
@@ -37,7 +56,61 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Handles bad scans and strange cases, and catches mistakes.
 - 👉 **Your next step:** Move toward checking data. Or learn the accounts or records work that your data feeds into.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/about/data-for-occupations-not-covered-in-detail.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Telemarketer
+
+**One of the most exposed jobs on this page. Plan a move now.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -21% | $35,450 | 5,800 | 8 of 785 |
+
+**Why:** US jobs are expected to fall from about 60,900 to 47,800 in ten years.
+
+**What research shows:** AI callers are not perfect. In a [test with about 90,000 people](https://researchportal.hkust.edu.hk/en/publications/monologue-vs-dialogue-a-field-experiment-of-ai-enabled-telemarket/), ordinary one-way sales calls got an 18% higher response than AI calls that tried to hold a conversation.
+
+- 🤖 **What AI already does:** Calls long lists of people, reads scripts and answers simple questions.
+- 🙋 **What a person still does:** Handles doubts, builds trust and closes bigger sales.
+- 👉 **Your next step:** Move to sales for business customers, or to looking after existing customers.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/emp/tables/fastest-declining-occupations.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Bank teller
+
+**Fewer people visit a bank, so there are fewer desks to fill.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -13% | $43,030 | 26,800 | 159 of 785 |
+
+**Why:** All the openings come from people leaving. No new jobs are expected overall.
+
+**What research shows:** History is interesting here. When cash machines arrived, the number of US tellers [held steady and even rose a little](https://conversableeconomist.com/2015/03/03/atms-and-a-rising-number-of-bank-tellers/), because banks opened more branches. This time the forecast points down.
+
+- 🤖 **What machines already do:** Handle cash, transfers and balance checks.
+- 🙋 **What a person still does:** Helps with fraud, big life events and customers who find apps hard.
+- 👉 **Your next step:** Learn loans, fraud checks or small business banking while you still have the job.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/tellers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Computer programmer
+
+**Only writing code is risky. Deciding what to build is safer.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -7% | $100,390 | 4,400 | 81 of 785 |
+
+**Why:** The US counts programmers, who mostly write code, apart from software developers, who also design the product. Developer jobs are expected to grow by 10%.
+
+**What research shows:** In a [2026 survey](https://survey.stackoverflow.co/2026/ai), 73% of those asked said they use AI coding tools every day.
+
+- 🤖 **What AI already does:** Writes, explains and translates everyday code.
+- 🙋 **What a person still does:** Understands old systems, tests the result and fixes what breaks.
+- 👉 **Your next step:** Move toward [software developer](#software-developer) work: design, reviews and talking to users.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Cashier
 
@@ -55,7 +128,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Checks ages, handles refunds, calms upset customers and prevents theft.
 - 👉 **Your next step:** Ask for stock, supervisor or customer help duties. They are good steps to a better-paid job.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/cashiers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/cashiers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Bookkeeping clerk
 
@@ -73,7 +146,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Finds out why a number looks wrong, and explains it to the client.
 - 👉 **Your next step:** Look at accounting. It is close to your work and expected to grow by 5%.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Office assistant
 
@@ -91,7 +164,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Knows who matters, fixes surprises and keeps secrets.
 - 👉 **Your next step:** Look at medical offices, or take on event, project or budget work.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Journalist
 
@@ -109,7 +182,25 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Goes to the place, finds sources and answers for the facts.
 - 👉 **Your next step:** Know one subject better than anyone else in your newsroom.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/reporters-correspondents-and-broadcast-news-analysts.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/reporters-correspondents-and-broadcast-news-analysts.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Insurance claims adjuster
+
+**Simple claims go to software. Messy claims still need a person.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -6% | $78,020 | 21,600 | 228 of 785 |
+
+**Why:** US forecasters say AI can [quickly estimate damage](https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm) to property, so fewer people are needed.
+
+**What research shows:** Insurers are cutting jobs. They announced [13,921 US job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) from January to November 2026, more than double the year before.
+
+- 🤖 **What AI already does:** Reads photos, estimates repair costs and sorts simple claims.
+- 🙋 **What a person still does:** Visits the site, spots fraud and talks to people on a bad day.
+- 👉 **Your next step:** Learn large, disputed or disaster claims, where judgment matters most.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Customer service agent
 
@@ -127,7 +218,25 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Helps angry customers and solves unusual problems.
 - 👉 **Your next step:** Ask for the difficult cases. Then look at customer success or sales support.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Medical transcriptionist
+
+**Typing is going to AI. Checking is what remains.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -4% | $40,410 | 6,200 | 572 of 785 |
+
+**Why:** AI can now [recognise speech and type it out](https://www.bls.gov/opub/mlr/2026/article/industry-and-occupational-employment-projections-overview.htm), so fewer people are needed.
+
+**What research shows:** The low AI use rank is misleading. It comes from chat tools, and this job is changed by speech tools.
+
+- 🤖 **What AI already does:** Turns a doctor's speech into written notes.
+- 🙋 **What a person still does:** Catches wrong drug names, wrong doses and missing words.
+- 👉 **Your next step:** Look at medical records or medical coding, or work that checks AI notes.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/medical-transcriptionists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Graphic designer
 
@@ -145,7 +254,25 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Understands the client, picks the right idea and keeps a brand consistent.
 - 👉 **Your next step:** Learn design for apps and websites. Those jobs are expected to grow by 6%.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/arts-and-design/graphic-designers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Editor
+
+**Grammar checks are going to AI. Taste and judgment are not.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🔴 -1% | $77,920 | 7,900 | 16 of 785 |
+
+**Why:** All the openings come from people leaving. No new jobs are expected overall.
+
+**What research shows:** Freelancers who edit and proofread got [2% fewer contracts and earned 5% less](https://www.brookings.edu/articles/is-generative-ai-a-job-killer-evidence-from-the-freelance-market) after the new AI tools came out in 2022.
+
+- 🤖 **What AI already does:** Fixes grammar, shortens text and suggests headlines.
+- 🙋 **What a person still does:** Decides what is worth publishing, checks facts and protects the writer's voice.
+- 👉 **Your next step:** Offer fact checking and full rewrites of AI drafts, on top of proofreading.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/editors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ## 🟡 Slower than average
 
@@ -165,7 +292,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Brings real experience, interviews, opinions and a voice people trust.
 - 👉 **Your next step:** Write about things you have seen or done yourself. Offer to edit AI drafts too.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/writers-and-authors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Paralegal
 
@@ -183,7 +310,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Checks every source, prepares for court and deals with clients.
 - 👉 **Your next step:** Become the person who checks the work of the AI.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### High school teacher
 
@@ -201,7 +328,61 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Runs the class, notices a struggling child and builds trust.
 - 👉 **Your next step:** Use AI for planning and worksheets, and spend the saved time with students.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/high-school-teachers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Shop sales assistant
+
+**Not much growth, but shops hire huge numbers of people every year.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟡 0% | $35,560 | 550,600 | 94 of 785 |
+
+**Why:** Most openings come from people who change jobs or retire.
+
+**What research shows:** Shops are less sure about replacing people at the till. In a 2026 survey, only [36% planned to invest in self-checkout](https://www.techspot.com/news/114106-retailers-pulling-back-self-checkout-after-years-theft.html), 7 points fewer than the year before.
+
+- 🤖 **What AI already does:** Answers product questions online and tracks stock.
+- 🙋 **What a person still does:** Shows the product, reads the customer and solves problems on the spot.
+- 👉 **Your next step:** Learn products that need advice, such as phones, furniture or beauty. Then aim for team leader.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/retail-sales-workers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Primary school teacher
+
+**Young children need a person in the room.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟡 0% | $63,820 | 99,400 | 267 of 785 |
+
+**Why:** The flat forecast comes from fewer children in school, and from local budgets.
+
+**What research shows:** US teachers who use AI every week say it [saves them about 5.9 hours a week](https://news.gallup.com/poll/691967/three-teachers-weekly-saving-six-weeks-year.aspx).
+
+- 🤖 **What AI already does:** Drafts worksheets, lesson ideas and notes to parents.
+- 🙋 **What a person still does:** Teaches reading, calms a class and notices when a child needs help.
+- 👉 **Your next step:** Use AI for planning. Extra training in special needs or languages can set you apart.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Financial advisor
+
+**People still trust people with their money, but growth has slowed.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟡 +1% | $105,070 | 17,100 | 20 of 785 |
+
+**Why:** The US forecast dropped a lot. A year earlier it expected 10% growth, and now it expects 1%.
+
+**What research shows:** In a 2026 Gallup poll, only about [3 in 10 US adults](https://fortune.com/2026/08/08/financial-advisers-trust-ai-usage-gap-gallup/) had confidence in AI for managing money.
+
+- 🤖 **What AI already does:** Compares products, builds simple plans and explains money terms.
+- 🙋 **What a person still does:** Listens, calms clients in bad markets and takes responsibility.
+- 👉 **Your next step:** Focus on hard moments: retirement, divorce, inheritance and selling a business.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/personal-financial-advisors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Translator
 
@@ -219,9 +400,27 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Works in courts and hospitals, and on contracts, live events and books.
 - 👉 **Your next step:** Get certified in legal or medical work, where a mistake is expensive.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
-## 🟢 Growing
+### Real estate agent
+
+**AI writes the listing. People still want help with the biggest purchase of their life.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟡 +2% | $57,400 | 40,400 | 129 of 785 |
+
+**Why:** Slow growth, and most openings come from people leaving.
+
+**What research shows:** In 2025, [88% of US home buyers](https://www.nar.realtor/news/economists-outlook/top-10-takeaways-from-nars-2025-profile-of-home-buyers-and-sellers) used an agent. The number comes from the agents' own association.
+
+- 🤖 **What AI already does:** Writes listings, edits photos and answers first questions.
+- 🙋 **What a person still does:** Shows homes, knows the area and negotiates the price.
+- 👉 **Your next step:** Know one area better than any website does.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+## 🟢 Average or faster
 
 ### Truck driver
 
@@ -239,7 +438,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Handles city streets, loading, bad weather and breakdowns.
 - 👉 **Your next step:** Get a special licence, such as for dangerous goods. Local routes may be safer than long ones.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/transportation-and-material-moving/heavy-and-tractor-trailer-truck-drivers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Web developer
 
@@ -257,7 +456,25 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Finds odd bugs, keeps sites safe and fast, and works out what the client needs.
 - 👉 **Your next step:** Go beyond simple sites. Learn security, speed, online shops or accessibility.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Doctor
+
+**AI is taking the typing. The patient still needs a doctor.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +4% | $275,930 | 22,100 | 334 of 785 |
+
+**Why:** About 31,300 more jobs are expected in ten years.
+
+**What research shows:** AI note-taking is being tested in proper trials, such as [this one with 238 doctors](https://pubmed.ncbi.nlm.nih.gov/41497288/). The goal is less paperwork, with the doctor still in charge.
+
+- 🤖 **What AI already does:** Writes visit notes, sums up records and helps read some scans.
+- 🙋 **What a person still does:** Examines, decides, explains bad news and carries the responsibility.
+- 👉 **Your next step:** Try an AI note tool your hospital has approved, and check every note.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Accountant
 
@@ -275,7 +492,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Uses judgment, signs off, and gives advice on tax and business.
 - 👉 **Your next step:** Spend less time preparing numbers and more time explaining them.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Lawyer
 
@@ -293,7 +510,25 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Plans the case, argues in court, negotiates and takes responsibility.
 - 👉 **Your next step:** Use AI for speed, and check every case it mentions yourself.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/lawyers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/legal/lawyers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Pharmacist
+
+**Good outlook in hospitals and clinics, weaker in shops.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +5% | $140,910 | 12,500 | 119 of 785 |
+
+**Why:** High street pharmacies need fewer people, because chains are merging and more medicine is ordered online.
+
+**What research shows:** This job ranks 119 of 785 in the [Microsoft study](https://github.com/microsoft/working-with-ai). Much of the work is giving information, which AI chat tools do well.
+
+- 🤖 **What AI already does:** Checks for medicines that do not mix, and answers common questions.
+- 🙋 **What a person still does:** Makes the final safety check and advises worried patients.
+- 👉 **Your next step:** Look at hospital or clinic work, where you advise doctors and patients directly.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/pharmacists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Nurse
 
@@ -311,7 +546,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Gives hands-on care, makes quick decisions and comforts people.
 - 👉 **Your next step:** Think about more training. Nurse practitioner is the [fastest-growing US job](https://www.bls.gov/ooh/fastest-growing.htm), at about 41%.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/registered-nurses.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/registered-nurses.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### HR specialist
 
@@ -329,7 +564,25 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Handles conflict, fairness, hard talks and final hiring decisions.
 - 👉 **Your next step:** Learn how to check hiring tools for unfair results. Few people can do this.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Civil engineer
+
+**AI helps with the drawings. A person still signs them.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +6% | $100,840 | 22,700 | 232 of 785 |
+
+**Why:** Growth is twice the average for all jobs.
+
+**What research shows:** US forecasters expect AI to bring [only modest time savings](https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm) in engineering, much like earlier software did.
+
+- 🤖 **What AI already does:** Drafts reports, runs calculations and compares designs.
+- 🙋 **What a person still does:** Visits the site, judges the risk and signs for safety.
+- 👉 **Your next step:** Get your professional licence. AI cannot sign for a bridge.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Plumber
 
@@ -347,7 +600,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Does almost everything under the sink.
 - 👉 **Your next step:** Let AI do the office work, so you can take more jobs.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Marketing manager
 
@@ -365,7 +618,61 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Chooses the plan, the budget and what the brand will never say.
 - 👉 **Your next step:** Get good at proving which work brought in sales.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/management/advertising-promotions-and-marketing-managers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Project manager
+
+**AI writes the update. People still have to get people to agree.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +7% | $102,320 | 76,500 | 278 of 785 |
+
+**Why:** About 73,200 more jobs are expected in ten years.
+
+**What research shows:** In a [trial with thousands of office workers](https://arxiv.org/abs/2504.11436), an AI helper cut email time by two hours a week for people who used it.
+
+- 🤖 **What AI already does:** Writes meeting notes, status updates and first plans.
+- 🙋 **What a person still does:** Settles arguments, makes trade-offs and keeps promises realistic.
+- 👉 **Your next step:** Know the subject of your projects well. Managers who only pass on updates are easier to replace.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Market research analyst
+
+**AI fits this job very well, and it is still growing.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +7% | $78,760 | 82,000 | 26 of 785 |
+
+**Why:** Growth is about twice the average for all jobs.
+
+**What research shows:** This job ranks 26 of 785 for AI use in the [Microsoft study](https://github.com/microsoft/working-with-ai). Like data scientist, it shows that a high rank does not always mean fewer jobs.
+
+- 🤖 **What AI already does:** Sums up reports, sorts survey answers and makes charts.
+- 🙋 **What a person still does:** Asks the right people the right questions, and tells the company what to do.
+- 👉 **Your next step:** Get good at talking to real customers. AI only knows what is already written down.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Cook
+
+**Kitchen robots get headlines. Kitchens still hire people.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +7% | $36,640 | 393,200 | 307 of 785 |
+
+**Why:** Restaurant cooks are growing even faster, at 12%.
+
+**What research shows:** One well-known kitchen robot, Flippy, had [only 14 machines at work](https://fortune.com/2026/02/26/robot-disruption-fast-food-short-order-cook-flippy-labor-shortage/) at the end of 2025.
+
+- 🤖 **What AI already does:** Helps with menus, orders and food costs. A few robots fry food.
+- 🙋 **What a person still does:** Tastes, adjusts, moves fast and works in a small, hot kitchen.
+- 👉 **Your next step:** Learn food costs and running a team. That is the way to head cook.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/food-preparation-and-serving/cooks.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Electrician
 
@@ -383,7 +690,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Does safe wiring in real buildings, each one different.
 - 👉 **Your next step:** Add solar or data center skills. Solar installer is one of the [fastest-growing US jobs](https://www.bls.gov/ooh/fastest-growing.htm).
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Software developer
 
@@ -401,7 +708,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Decides what to build, reviews code, keeps it safe and fixes live problems.
 - 👉 **Your next step:** If you are new, show finished projects that real people use. Learn to review AI code well.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Home care aide
 
@@ -419,7 +726,25 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Washes, lifts, cooks and keeps people company.
 - 👉 **Your next step:** Look for an employer that pays for training toward nursing.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
+
+### Cybersecurity analyst
+
+**Strong growth, but the first job is harder to get.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +21% | $129,180 | 14,100 | 205 of 785 |
+
+**Why:** About 40,600 more jobs are expected in ten years.
+
+**What research shows:** In a [2026 survey of security workers](https://www.isc2.org/insights/2026/07/isc2-ai-pulse-survey-2026), 56% said AI has reduced the need for beginners. But 53% said it is creating new beginner jobs.
+
+- 🤖 **What AI already does:** Sorts alerts, reads logs and writes first reports.
+- 🙋 **What a person still does:** Investigates real attacks, decides what to shut down and explains the risk.
+- 👉 **Your next step:** Build a home lab, and learn how to protect AI systems too.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ### Data scientist
 
@@ -437,7 +762,7 @@ The numbers and studies have links. The three lines at the end of each job are o
 - 🙋 **What a person still does:** Asks the right question and knows when the data is misleading.
 - 👉 **Your next step:** Learn one industry deeply. Tools change, but knowing the business lasts.
 
-<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/math/data-scientists.htm) · [Back to top](#the-23-jobs-one-by-one)</sub>
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/math/data-scientists.htm) · [Back to top](#the-40-jobs-one-by-one)</sub>
 
 ---
 
@@ -447,6 +772,10 @@ The numbers and studies have links. The three lines at the end of each job are o
 - **Office assistant:** the forecast leaves out legal, medical and executive assistants. The pay and openings cover all types.
 - **Web developer:** the numbers leave out interface designers.
 - **Plumber:** the numbers include pipefitters and steamfitters.
+- **Primary school teacher:** the numbers include kindergarten teachers.
+- **Real estate agent:** the numbers include brokers. The AI rank is for sales agents.
+- **Doctor:** the numbers cover all doctors and surgeons. The AI rank is for family doctors.
+- **Cook:** the numbers cover all cooks. The AI rank is for restaurant cooks.
 - **AI use rank:** we sorted the scores in the [Microsoft file](https://github.com/microsoft/working-with-ai). The study used chats from one Microsoft tool.
 - These are US numbers. Pay and demand in your country may be very different.
 
