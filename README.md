@@ -42,66 +42,66 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 
 **AI use rank** comes from a Microsoft study of real AI chats. It ranks 785 jobs by how well AI fits their tasks. Number 1 fits best.
 
-| Job | Forecast | Typical US pay | AI use rank |
-|---|---|---|---|
-| 🔴 [Data entry clerk](jobs.md#data-entry-clerk) | -26% | $41,340 | 70 |
-| 🔴 [Telemarketer](jobs.md#telemarketer) | -21% | $35,450 | 8 |
-| 🔴 [Bank teller](jobs.md#bank-teller) | -13% | $43,030 | 159 |
-| 🔴 [Computer programmer](jobs.md#computer-programmer) | -7% | $100,390 | 81 |
-| 🔴 [Cashier](jobs.md#cashier) | -6% | $32,880 | 97 |
-| 🔴 [Bookkeeping clerk](jobs.md#bookkeeping-clerk) | -6% | $50,670 | 170 |
-| 🔴 [Office assistant](jobs.md#office-assistant) | -6% | $48,310 | 143 |
-| 🔴 [Journalist](jobs.md#journalist) | -6% | $62,200 | 11 |
-| 🔴 [Insurance claims adjuster](jobs.md#insurance-claims-adjuster) | -6% | $78,020 | 228 |
-| 🔴 [Customer service agent](jobs.md#customer-service-agent) | -5% | $44,770 | 7 |
-| 🔴 [Medical transcriptionist](jobs.md#medical-transcriptionist) | -4% | $40,410 | 572 |
-| 🔴 [Graphic designer](jobs.md#graphic-designer) | -2% | $62,960 | 196 |
-| 🔴 [Receptionist](jobs.md#receptionist) | -2% | $38,010 | 176 |
-| 🔴 [Editor](jobs.md#editor) | -1% | $77,920 | 16 |
-| 🔴 [Photographer](jobs.md#photographer) | -1% | $44,660 | 166 |
-| 🟡 [Writer](jobs.md#writer) | 0% | $76,910 | 3 |
-| 🟡 [Paralegal](jobs.md#paralegal) | 0% | $62,890 | 668 |
-| 🟡 [High school teacher](jobs.md#high-school-teacher) | 0% | $72,040 | 299 |
-| 🟡 [Shop sales assistant](jobs.md#shop-sales-assistant) | 0% | $35,560 | 94 |
-| 🟡 [Primary school teacher](jobs.md#primary-school-teacher) | 0% | $63,820 | 267 |
-| 🟡 [Travel agent](jobs.md#travel-agent) | 0% | $50,160 | 182 |
-| 🟡 [Financial advisor](jobs.md#financial-advisor) | +1% | $105,070 | 20 |
-| 🟡 [Translator](jobs.md#translator) | +2% | $60,170 | 1 |
-| 🟡 [Real estate agent](jobs.md#real-estate-agent) | +2% | $57,400 | 129 |
-| 🟢 [Radiologist](jobs.md#radiologist) | +3% | $420,860 | 400 |
-| 🟢 [Truck driver](jobs.md#truck-driver) | +4% | $58,640 | 412 |
-| 🟢 [Web developer](jobs.md#web-developer) | +4% | $92,650 | 21 |
-| 🟢 [Doctor](jobs.md#doctor) | +4% | $275,930 | 334 |
-| 🟢 [Carpenter](jobs.md#carpenter) | +4% | $60,580 | 670 |
-| 🟢 [Architect](jobs.md#architect) | +4% | $99,280 | 302 |
-| 🟢 [Accountant](jobs.md#accountant) | +5% | $83,680 | 255 |
-| 🟢 [Lawyer](jobs.md#lawyer) | +5% | $159,670 | 286 |
-| 🟢 [Pharmacist](jobs.md#pharmacist) | +5% | $140,910 | 119 |
-| 🟢 [Car mechanic](jobs.md#car-mechanic) | +5% | $50,620 | 449 |
-| 🟢 [Nurse](jobs.md#nurse) | +6% | $97,550 | 460 |
-| 🟢 [HR specialist](jobs.md#hr-specialist) | +6% | $75,940 | 243 |
-| 🟢 [Civil engineer](jobs.md#civil-engineer) | +6% | $100,840 | 232 |
-| 🟢 [Software tester](jobs.md#software-tester) | +6% | $104,300 | 53 |
-| 🟢 [Plumber](jobs.md#plumber) | +7% | $63,800 | 613 |
-| 🟢 [Marketing manager](jobs.md#marketing-manager) | +7% | $166,790 | 266 |
-| 🟢 [Project manager](jobs.md#project-manager) | +7% | $102,320 | 278 |
-| 🟢 [Market research analyst](jobs.md#market-research-analyst) | +7% | $78,760 | 26 |
-| 🟢 [Cook](jobs.md#cook) | +7% | $36,640 | 307 |
-| 🟢 [Delivery driver](jobs.md#delivery-driver) | +7% | $43,950 | 467 |
-| 🟢 [Electrician](jobs.md#electrician) | +9% | $63,190 | 371 |
-| 🟢 [Software developer](jobs.md#software-developer) | +10% | $135,980 | 120 |
-| 🟢 [Home care aide](jobs.md#home-care-aide) | +18% | $35,800 | 689 |
-| 🟢 [Therapist or counselor](jobs.md#therapist-or-counselor) | +18% | $59,350 | 290 |
-| 🟢 [Cybersecurity analyst](jobs.md#cybersecurity-analyst) | +21% | $129,180 | 205 |
-| 🟢 [Data scientist](jobs.md#data-scientist) | +35% | $120,230 | 19 |
+| Job | US forecast | Typical US pay | Typical India pay | AI use rank |
+|---|---|---|---|---|
+| 🔴 [Data entry clerk](jobs.md#data-entry-clerk) | -26% | $41,340 | ₹2.3 to 2.5 lakh | 70 |
+| 🔴 [Telemarketer](jobs.md#telemarketer) | -21% | $35,450 | ₹2 to 2.2 lakh | 8 |
+| 🔴 [Bank teller](jobs.md#bank-teller) | -13% | $43,030 | ₹3.2 to 3.5 lakh | 159 |
+| 🔴 [Computer programmer](jobs.md#computer-programmer) | -7% | $100,390 | ₹4.4 to 4.9 lakh | 81 |
+| 🔴 [Cashier](jobs.md#cashier) | -6% | $32,880 | ₹2.3 to 2.6 lakh | 97 |
+| 🔴 [Bookkeeping clerk](jobs.md#bookkeeping-clerk) | -6% | $50,670 | ₹3.5 to 3.9 lakh | 170 |
+| 🔴 [Office assistant](jobs.md#office-assistant) | -6% | $48,310 | ₹2.7 to 3 lakh | 143 |
+| 🔴 [Journalist](jobs.md#journalist) | -6% | $62,200 | ₹4.4 to 4.9 lakh | 11 |
+| 🔴 [Insurance claims adjuster](jobs.md#insurance-claims-adjuster) | -6% | $78,020 | ₹3.9 to 4.3 lakh | 228 |
+| 🔴 [Customer service agent](jobs.md#customer-service-agent) | -5% | $44,770 | ₹3.1 to 3.5 lakh | 7 |
+| 🔴 [Medical transcriptionist](jobs.md#medical-transcriptionist) | -4% | $40,410 | ₹3.1 to 3.4 lakh | 572 |
+| 🔴 [Graphic designer](jobs.md#graphic-designer) | -2% | $62,960 | ₹4.3 to 4.7 lakh | 196 |
+| 🔴 [Receptionist](jobs.md#receptionist) | -2% | $38,010 | ₹2.2 to 2.4 lakh | 176 |
+| 🔴 [Editor](jobs.md#editor) | -1% | $77,920 | ₹5.6 to 6.2 lakh | 16 |
+| 🔴 [Photographer](jobs.md#photographer) | -1% | $44,660 | ₹3.8 to 4.2 lakh | 166 |
+| 🟡 [Writer](jobs.md#writer) | 0% | $76,910 | ₹3.9 to 4.3 lakh | 3 |
+| 🟡 [Paralegal](jobs.md#paralegal) | 0% | $62,890 | ₹6.4 to 7 lakh | 668 |
+| 🟡 [High school teacher](jobs.md#high-school-teacher) | 0% | $72,040 | ₹4.8 to 5.3 lakh | 299 |
+| 🟡 [Shop sales assistant](jobs.md#shop-sales-assistant) | 0% | $35,560 | ₹3.2 to 3.6 lakh | 94 |
+| 🟡 [Primary school teacher](jobs.md#primary-school-teacher) | 0% | $63,820 | ₹2.7 to 3 lakh | 267 |
+| 🟡 [Travel agent](jobs.md#travel-agent) | 0% | $50,160 | ₹3.4 to 3.8 lakh | 182 |
+| 🟡 [Financial advisor](jobs.md#financial-advisor) | +1% | $105,070 | ₹4.8 to 5.3 lakh | 20 |
+| 🟡 [Translator](jobs.md#translator) | +2% | $60,170 | ₹4.3 to 4.8 lakh | 1 |
+| 🟡 [Real estate agent](jobs.md#real-estate-agent) | +2% | $57,400 | ₹3.3 to 3.7 lakh | 129 |
+| 🟢 [Radiologist](jobs.md#radiologist) | +3% | $420,860 | ₹25.8 to 28.9 lakh | 400 |
+| 🟢 [Truck driver](jobs.md#truck-driver) | +4% | $58,640 | ₹3.8 to 4.2 lakh | 412 |
+| 🟢 [Web developer](jobs.md#web-developer) | +4% | $92,650 | ₹4.4 to 4.9 lakh | 21 |
+| 🟢 [Doctor](jobs.md#doctor) | +4% | $275,930 | ₹8 to 8.9 lakh | 334 |
+| 🟢 [Carpenter](jobs.md#carpenter) | +4% | $60,580 | ₹3.4 to 3.7 lakh | 670 |
+| 🟢 [Architect](jobs.md#architect) | +4% | $99,280 | ₹4.2 to 11 lakh | 302 |
+| 🟢 [Accountant](jobs.md#accountant) | +5% | $83,680 | ₹3.4 to 3.8 lakh | 255 |
+| 🟢 [Lawyer](jobs.md#lawyer) | +5% | $159,670 | ₹4.8 to 5.3 lakh | 286 |
+| 🟢 [Pharmacist](jobs.md#pharmacist) | +5% | $140,910 | ₹2.7 to 3 lakh | 119 |
+| 🟢 [Car mechanic](jobs.md#car-mechanic) | +5% | $50,620 | ₹2.7 to 3 lakh | 449 |
+| 🟢 [Nurse](jobs.md#nurse) | +6% | $97,550 | ₹2.8 to 3.1 lakh | 460 |
+| 🟢 [HR specialist](jobs.md#hr-specialist) | +6% | $75,940 | ₹3.5 to 3.9 lakh | 243 |
+| 🟢 [Civil engineer](jobs.md#civil-engineer) | +6% | $100,840 | ₹4.8 to 5.3 lakh | 232 |
+| 🟢 [Software tester](jobs.md#software-tester) | +6% | $104,300 | ₹5.1 to 5.7 lakh | 53 |
+| 🟢 [Plumber](jobs.md#plumber) | +7% | $63,800 | ₹3 to 3.3 lakh | 613 |
+| 🟢 [Marketing manager](jobs.md#marketing-manager) | +7% | $166,790 | ₹12.6 to 13.9 lakh | 266 |
+| 🟢 [Project manager](jobs.md#project-manager) | +7% | $102,320 | ₹17.1 to 18.9 lakh | 278 |
+| 🟢 [Market research analyst](jobs.md#market-research-analyst) | +7% | $78,760 | ₹4.4 to 4.9 lakh | 26 |
+| 🟢 [Cook](jobs.md#cook) | +7% | $36,640 | ₹3.7 to 4.1 lakh | 307 |
+| 🟢 [Delivery driver](jobs.md#delivery-driver) | +7% | $43,950 | ₹2.4 to 2.7 lakh | 467 |
+| 🟢 [Electrician](jobs.md#electrician) | +9% | $63,190 | ₹2.7 to 3 lakh | 371 |
+| 🟢 [Software developer](jobs.md#software-developer) | +10% | $135,980 | ₹9.5 to 10.5 lakh | 120 |
+| 🟢 [Home care aide](jobs.md#home-care-aide) | +18% | $35,800 | ₹3.7 to 4.1 lakh | 689 |
+| 🟢 [Therapist or counselor](jobs.md#therapist-or-counselor) | +18% | $59,350 | ₹4.1 to 4.5 lakh | 290 |
+| 🟢 [Cybersecurity analyst](jobs.md#cybersecurity-analyst) | +21% | $129,180 | ₹6.5 to 7.2 lakh | 205 |
+| 🟢 [Data scientist](jobs.md#data-scientist) | +35% | $120,230 | ₹15.2 to 16.8 lakh | 19 |
 
 🔴 shrinking · 🟡 slower than average · 🟢 average or faster
 
 **The surprise:** a job where AI fits well is not always a shrinking job. Data scientists rank 19 for AI and are among the fastest-growing jobs. Microsoft's researchers also say their ranking [does not show which jobs will be replaced](https://www.microsoft.com/en-us/research/blog/applicability-vs-job-displacement-further-notes-on-our-recent-research-on-ai-and-occupations/).
 
-A forecast is a careful guess, and these are US numbers. Your country may differ.
+A forecast is a careful guess, and it covers the US only. We found no official Indian forecast for single jobs. Indian pay is per year, as reported by workers on [AmbitionBox](https://www.ambitionbox.com/salaries). One lakh is 100,000 rupees.
 
-**Read more:** [the 50 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 50 jobs, one by one](jobs.md). Each has pay, openings, research, a line about India, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 
@@ -194,6 +194,8 @@ Yes. AI helped with research and drafting. Every number links to its source, so 
 - [AI and Jobs](https://icrier.org/pdf/AI-and-Jobs.pdf): survey of 651 IT firms, by ICRIER (PDF, 2026, supported by OpenAI)
 - [Roadmap for Job Creation in the AI Economy](https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf): NITI Aayog, a government think tank (PDF, 2025)
 - [Economic Survey, chapter 14](https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap14.pdf): the finance ministry on AI and office work (PDF)
+- [Naukri JobSpeak](https://www.naukri.com/blog/naukri-jobspeak-oct-nov-2026-white-collar-hiring-steady-consumer-durables-auto-growth/): office hiring by industry (November 2026)
+- [AmbitionBox](https://www.ambitionbox.com/salaries): pay reported by workers
 - [Ministry of Statistics](https://www.mospi.gov.in/): official job and unemployment numbers
 
 **Find work and learn**
