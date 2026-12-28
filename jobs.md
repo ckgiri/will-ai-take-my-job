@@ -14,7 +14,7 @@
 🟡 [Writer](#writer) · 🔴 [Editor](#editor) · 🔴 [Journalist](#journalist) · 🟡 [Translator](#translator) · 🔴 [Graphic designer](#graphic-designer)
 
 **🛒 Sales and customers**<br>
-🔴 [Cashier](#cashier) · 🟡 [Shop sales assistant](#shop-sales-assistant) · 🔴 [Customer service agent](#customer-service-agent) · 🔴 [Telemarketer](#telemarketer) · 🟡 [Real estate agent](#real-estate-agent) · 🟢 [Marketing manager](#marketing-manager) · 🟢 [Market research analyst](#market-research-analyst)
+🔴 [Cashier](#cashier) · 🟡 [Shop sales assistant](#shop-sales-assistant) · 🔴 [Customer service agent](#customer-service-agent) · 🔴 [Telemarketer](#telemarketer) · 🟡 [Real estate agent](#real-estate-agent) · 🟢 [Marketing manager](#marketing-manager) · 🟢 [Market research analyst](#market-research-analyst) · 🟡 [Travel agent](#travel-agent)
 
 **🩺 Health and care**<br>
 🟢 [Doctor](#doctor) · 🟢 [Nurse](#nurse) · 🟢 [Pharmacist](#pharmacist) · 🔴 [Medical transcriptionist](#medical-transcriptionist) · 🟢 [Home care aide](#home-care-aide)
@@ -383,6 +383,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 👉 **Your next step:** Use AI for planning. Extra training in special needs or languages can set you apart.
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/education-training-and-library/kindergarten-and-elementary-school-teachers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
+### Travel agent
+
+**Simple trips are booked online. Difficult trips still need a person.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟡 0% | $50,160 | 5,900 | 182 of 785 |
+
+**Why:** The number of US jobs is expected to stay almost the same, at about 61,500.
+
+**What research shows:** The job ranks 182 of 785 in the [Microsoft study](https://github.com/microsoft/working-with-ai), so AI fits a fair part of it. Many agents earn from fees and commission, so pay can go up and down.
+
+- 🤖 **What AI already does:** Plans simple trips, compares prices and answers common questions.
+- 🙋 **What a person still does:** Fixes cancelled flights, plans big trips and takes the blame when things go wrong.
+- 👉 **Your next step:** Pick a special area, such as group trips, weddings, cruises or business travel.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/sales/travel-agents.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Financial advisor
 

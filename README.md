@@ -1,8 +1,8 @@
-<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 41 jobs, real numbers, and what to do next" width="100%"></h1>
+<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 42 jobs, real numbers, and what to do next" width="100%"></h1>
 
 <p align="center">
   <b>You have probably asked this question late at night. Here is a calm answer, with real numbers.</b><br>
-  41 jobs, what AI already does in each one, what still needs a person, and what to do next.
+  42 jobs, what AI already does in each one, what still needs a person, and what to do next.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 41 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 42 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -63,6 +63,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 | 🟡 [High school teacher](jobs.md#high-school-teacher) | 0% | $72,040 | 299 |
 | 🟡 [Shop sales assistant](jobs.md#shop-sales-assistant) | 0% | $35,560 | 94 |
 | 🟡 [Primary school teacher](jobs.md#primary-school-teacher) | 0% | $63,820 | 267 |
+| 🟡 [Travel agent](jobs.md#travel-agent) | 0% | $50,160 | 182 |
 | 🟡 [Financial advisor](jobs.md#financial-advisor) | +1% | $105,070 | 20 |
 | 🟡 [Translator](jobs.md#translator) | +2% | $60,170 | 1 |
 | 🟡 [Real estate agent](jobs.md#real-estate-agent) | +2% | $57,400 | 129 |
@@ -92,7 +93,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-**Read more:** [the 41 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 42 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 
