@@ -1,8 +1,8 @@
-<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 42 jobs, real numbers, and what to do next" width="100%"></h1>
+<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 43 jobs, real numbers, and what to do next" width="100%"></h1>
 
 <p align="center">
   <b>You have probably asked this question late at night. Here is a calm answer, with real numbers.</b><br>
-  42 jobs, what AI already does in each one, what still needs a person, and what to do next.
+  43 jobs, what AI already does in each one, what still needs a person, and what to do next.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 42 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 43 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -76,6 +76,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 | 🟢 [Nurse](jobs.md#nurse) | +6% | $97,550 | 460 |
 | 🟢 [HR specialist](jobs.md#hr-specialist) | +6% | $75,940 | 243 |
 | 🟢 [Civil engineer](jobs.md#civil-engineer) | +6% | $100,840 | 232 |
+| 🟢 [Software tester](jobs.md#software-tester) | +6% | $104,300 | 53 |
 | 🟢 [Plumber](jobs.md#plumber) | +7% | $63,800 | 613 |
 | 🟢 [Marketing manager](jobs.md#marketing-manager) | +7% | $166,790 | 266 |
 | 🟢 [Project manager](jobs.md#project-manager) | +7% | $102,320 | 278 |
@@ -93,7 +94,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-**Read more:** [the 42 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 43 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 

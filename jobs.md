@@ -8,7 +8,7 @@
 🔴 [Data entry clerk](#data-entry-clerk) · 🔴 [Office assistant](#office-assistant) · 🔴 [Bookkeeping clerk](#bookkeeping-clerk) · 🔴 [Bank teller](#bank-teller) · 🟢 [Accountant](#accountant) · 🟡 [Financial advisor](#financial-advisor) · 🔴 [Insurance claims adjuster](#insurance-claims-adjuster) · 🟢 [HR specialist](#hr-specialist) · 🟢 [Project manager](#project-manager) · 🔴 [Receptionist](#receptionist)
 
 **💻 Technology**<br>
-🔴 [Computer programmer](#computer-programmer) · 🟢 [Web developer](#web-developer) · 🟢 [Software developer](#software-developer) · 🟢 [Cybersecurity analyst](#cybersecurity-analyst) · 🟢 [Data scientist](#data-scientist)
+🔴 [Computer programmer](#computer-programmer) · 🟢 [Web developer](#web-developer) · 🟢 [Software developer](#software-developer) · 🟢 [Cybersecurity analyst](#cybersecurity-analyst) · 🟢 [Data scientist](#data-scientist) · 🟢 [Software tester](#software-tester)
 
 **✍️ Words, media and design**<br>
 🟡 [Writer](#writer) · 🔴 [Editor](#editor) · 🔴 [Journalist](#journalist) · 🟡 [Translator](#translator) · 🔴 [Graphic designer](#graphic-designer)
@@ -620,6 +620,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
+### Software tester
+
+**Forecasts disagree. Clicking through the same test every day is the risky part.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +6% | $104,300 | 10,700 | 53 of 785 |
+
+**Why:** More software means more things to test.
+
+**What research shows:** The US expects growth. But a survey of employers by the [World Economic Forum](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf) names software testers among the roles seen as shrinking.
+
+- 🤖 **What AI already does:** Writes simple tests, runs them and reports what failed.
+- 🙋 **What a person still does:** Thinks of strange ways to break things, and decides if a product is ready.
+- 👉 **Your next step:** Learn to automate tests, and to test security and AI products.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
 ### Plumber
 
 **AI cannot fix a leaking pipe.**
@@ -812,6 +830,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - **Real estate agent:** the numbers include brokers. The AI rank is for sales agents.
 - **Doctor:** the numbers cover all doctors and surgeons. The AI rank is for family doctors.
 - **Cook:** the numbers cover all cooks. The AI rank is for restaurant cooks.
+- **Software tester:** the source page covers software developers too.
 - **AI use rank:** we sorted the scores in the [Microsoft file](https://github.com/microsoft/working-with-ai). The study used chats from one Microsoft tool.
 - These are US numbers. Pay and demand in your country may be very different.
 
