@@ -23,7 +23,7 @@
 🟡 [Primary school teacher](#primary-school-teacher) · 🟡 [High school teacher](#high-school-teacher) · 🟢 [Lawyer](#lawyer) · 🟡 [Paralegal](#paralegal)
 
 **🔧 Hands-on work**<br>
-🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer) · 🟢 [Delivery driver](#delivery-driver) · 🟢 [Carpenter](#carpenter) · 🟢 [Car mechanic](#car-mechanic)
+🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer) · 🟢 [Delivery driver](#delivery-driver) · 🟢 [Carpenter](#carpenter) · 🟢 [Car mechanic](#car-mechanic) · 🟢 [Architect](#architect)
 
 🔴 shrinking · 🟡 slower than average · 🟢 average or faster
 
@@ -565,6 +565,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 👉 **Your next step:** Learn to read digital plans, and try kitchens or repairs, where every job is different.
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
+### Architect
+
+**AI can draw a hundred ideas. The client still needs one that works.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +4% | $99,280 | 6,900 | 302 of 785 |
+
+**Why:** About 5,300 more jobs are expected in ten years.
+
+**What research shows:** US forecasters expect AI to bring [only modest time savings](https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm) in architecture and engineering, much like earlier software did.
+
+- 🤖 **What AI already does:** Makes quick concept pictures, floor plan ideas and first documents.
+- 🙋 **What a person still does:** Understands the client, the site and the rules, and signs the plans.
+- 👉 **Your next step:** Learn building rules and site work well. Use AI for early ideas.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/architecture-and-engineering/architects.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Accountant
 
