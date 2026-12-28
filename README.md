@@ -158,6 +158,30 @@ Check your company's rules first. Hidden use can get you into trouble, especiall
 **I am a student. Should I change my course?**
 Do not switch because of one headline. Pick a field you can stay with, learn its AI tools, and get real work experience early.
 
+**Will AI also create jobs?**
+Probably yes. Employers asked by the [World Economic Forum](https://www.weforum.org/media/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces) expect 170 million new jobs and 92 million lost jobs worldwide by 2030. AI is only one of the reasons. The new jobs may need different skills, or be in a different place.
+
+**How fast will this happen?**
+Nobody knows. The Stanford researchers say they [do not know](https://digitaleconomy.stanford.edu/news/canariesaug26/) if the trend will speed up, stop or turn around. Be careful with anyone who gives you an exact year.
+
+**What is happening to IT jobs in India?**
+New graduates feel it most. In a [survey of 651 IT firms](https://icrier.org/pdf/AI-and-Jobs.pdf), 55% said they have fewer entry-level staff, and 35% said they have more. Also, 63% want people who know both a business field and AI or data. The study was supported by OpenAI, so keep that in mind.
+
+**Are women affected more than men?**
+Their jobs are more exposed. The [UN's labour agency](https://www.ilo.org/publications/gen-ai-occupational-segregation-and-gender-equality-world-work) says 29% of jobs done mostly by women are exposed to AI, compared with 16% of jobs done mostly by men. The main reason is office and paperwork jobs.
+
+**Am I too old to learn AI?**
+No. The Stanford study finds no gap like the one for young workers among experienced workers. Your knowledge of the work is what makes AI useful, because you can see when it is wrong.
+
+**Do AI skills pay more?**
+Often, yes. PwC studied job adverts in 27 countries and found that jobs asking for AI skills offer [62% more on average](https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html). That compares adverts, so one short course will not raise your pay by 62%.
+
+**Where can I learn AI for free?**
+In India, start with [Skill India Digital](https://www.skillindiadigital.gov.in/free-online-courses/) and [SWAYAM](https://swayam.gov.in/). SWAYAM courses are free, but the exam for a certificate usually costs money. In any country, one real task done well with a free AI tool teaches you more than ten videos.
+
+**A company offered me a job by text message. Is it real?**
+Probably not. The US consumer agency says [honest employers never ask you to pay](https://consumer.ftc.gov/articles/job-scams) to get a job. Fake jobs target people who have just been laid off.
+
 **Did AI help to write this page?**
 Yes. AI helped with research and drafting. Every number links to its source, so you can check it yourself.
 
