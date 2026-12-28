@@ -23,7 +23,7 @@
 🟡 [Primary school teacher](#primary-school-teacher) · 🟡 [High school teacher](#high-school-teacher) · 🟢 [Lawyer](#lawyer) · 🟡 [Paralegal](#paralegal)
 
 **🔧 Hands-on work**<br>
-🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer)
+🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer) · 🟢 [Delivery driver](#delivery-driver)
 
 🔴 shrinking · 🟡 slower than average · 🟢 average or faster
 
@@ -764,6 +764,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/food-preparation-and-serving/cooks.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
+### Delivery driver
+
+**Online shopping keeps this job growing.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +7% | $43,950 | 152,700 | 467 of 785 |
+
+**Why:** People order more online and expect it faster, so more drivers are needed.
+
+**What research shows:** About 103,000 more US jobs are expected in ten years. Driverless trucks so far run mostly on [long motorway routes](#truck-driver), not to front doors.
+
+- 🤖 **What AI already does:** Plans the route and predicts arrival times.
+- 🙋 **What a person still does:** Parks, climbs stairs, finds the right door and deals with people.
+- 👉 **Your next step:** Look for an employer that offers fixed pay and benefits, or train for a heavy truck licence.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/transportation-and-material-moving/delivery-truck-drivers-and-driver-sales-workers.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
 ### Electrician
 
 **AI is creating work here, because data centers need a lot of wiring.**
@@ -885,6 +903,7 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - **Doctor:** the numbers cover all doctors and surgeons. The AI rank is for family doctors.
 - **Cook:** the numbers cover all cooks. The AI rank is for restaurant cooks.
 - **Software tester:** the source page covers software developers too.
+- **Delivery driver:** the AI rank is for light truck drivers.
 - **AI use rank:** we sorted the scores in the [Microsoft file](https://github.com/microsoft/working-with-ai). The study used chats from one Microsoft tool.
 - These are US numbers. Pay and demand in your country may be very different.
 
