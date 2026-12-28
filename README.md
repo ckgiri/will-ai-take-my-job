@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 50 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 50 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [India links](#-india) · [US links](#-united-states) · [All sources](#sources)
 
 </p>
 
@@ -187,20 +187,66 @@ Yes. AI helped with research and drafting. Every number links to its source, so 
 
 ## Sources
 
-**Job numbers**
+### 🇮🇳 India
 
-- [US job forecasts, 2025 to 2035](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm): the full table, from the US Bureau of Labor Statistics (BLS)
-- [Occupational Outlook Handbook](https://www.bls.gov/ooh/): pay, training and outlook for hundreds of jobs. It is free and very good
-- [How BLS thinks about AI](https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm), and its [latest overview](https://www.bls.gov/opub/mlr/2026/article/industry-and-occupational-employment-projections-overview.htm), which covers paralegals and translators
+**Research and reports**
 
-**AI and work**
+- [AI and Jobs](https://icrier.org/pdf/AI-and-Jobs.pdf): survey of 651 IT firms, by ICRIER (PDF, 2026, supported by OpenAI)
+- [Roadmap for Job Creation in the AI Economy](https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf): NITI Aayog, a government think tank (PDF, 2025)
+- [Economic Survey, chapter 14](https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap14.pdf): the finance ministry on AI and office work (PDF)
+- [Ministry of Statistics](https://www.mospi.gov.in/): official job and unemployment numbers
+
+**Find work and learn**
+
+- [National Career Service](https://www.ncs.gov.in/): free government job site. It never charges a fee
+- [Skill India Digital](https://www.skillindiadigital.gov.in/home): free courses, some about AI
+- [SWAYAM](https://swayam.gov.in/): free courses from Indian universities
+- [Apprenticeship India](https://www.apprenticeshipindia.gov.in/): learn a job while you are paid
+- [IndiaAI](https://indiaai.gov.in/): the government's AI programme
+
+**Your rights and money**
+
+- [Ministry of Labour](https://labour.gov.in/), and its [answers about the new labour codes](https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf) (PDF, October 2026)
+- [Samadhan](https://samadhan.labour.gov.in/): complain about unpaid wages
+- [EPFO](https://www.epfo.gov.in/) for provident fund, and [ESIC](https://www.esic.gov.in/) for health and unemployment benefit
+- [National Legal Services Authority](https://nalsa.gov.in/): free legal help for people who qualify
+- [Cyber Crime Portal](https://cybercrime.gov.in/): report a fake job offer
+
+### 🇺🇸 United States
+
+**Research and reports**
+
+- [Job forecasts, 2025 to 2035](https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm): every job in one table, from the Bureau of Labor Statistics (BLS)
+- [How BLS thinks about AI](https://www.bls.gov/opub/mlr/2025/article/incorporating-ai-impacts-in-bls-employment-projections.htm), and its [latest overview](https://www.bls.gov/opub/mlr/2026/article/industry-and-occupational-employment-projections-overview.htm)
+- [Canaries in the Coal Mine](https://digitaleconomy.stanford.edu/news/canariesaug26/): Stanford on young workers (August 2026)
+- [AI and the labor market](https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market): Yale Budget Lab, updated regularly
+- [Challenger job cuts report](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf): layoffs and the reasons given (PDF, November 2026)
+
+**Find work and learn**
+
+- [Occupational Outlook Handbook](https://www.bls.gov/ooh/): pay, training and outlook for hundreds of jobs
+- [My Next Move](https://www.mynextmove.org/): find jobs that match what you like
+- [O*NET](https://www.onetonline.org/): the tasks and skills behind each job
+- [Apprenticeship.gov](https://www.apprenticeship.gov/): learn a job while you are paid
+- [USAJOBS](https://www.usajobs.gov/): the official site for federal jobs
+
+**Your rights and money**
+
+- [Unemployment benefit finder](https://www.careeronestop.org/LocalHelp/UnemploymentBenefits/find-unemployment-benefits.aspx): pick your state and apply
+- [HealthCare.gov](https://www.healthcare.gov/coverage-outside-open-enrollment/special-enrollment-period/): health cover after a job ends
+- [Layoff notice rules](https://www.dol.gov/general/topic/termination/plantclosings), from the Department of Labor
+- [Severance agreements](https://www.eeoc.gov/laws/guidance/qa-understanding-waivers-discrimination-claims-employee-severance-agreements): what to check before you sign
+- [Job scams](https://consumer.ftc.gov/articles/job-scams): how to spot a fake offer
+- [211](https://www.211.org/): local help with food, rent and bills
+
+### 🌍 Worldwide
 
 - [Working with AI](https://arxiv.org/abs/2507.07935): the Microsoft study, with [the scores for all 785 jobs](https://github.com/microsoft/working-with-ai)
-- [Canaries in the Coal Mine](https://digitaleconomy.stanford.edu/news/canariesaug26/): Stanford on young workers (August 2026)
-- [Tracking the Impact of AI on the Labor Market](https://budgetlab.yale.edu/research/tracking-impact-ai-labor-market): Yale Budget Lab, updated regularly
 - [Generative AI and Jobs](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure): International Labour Organization (2025)
-- [Challenger job cuts report](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf): US layoffs and the reasons given (PDF, November 2026)
-- [Roadmap for Job Creation in the AI Economy](https://niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf): NITI Aayog on India (PDF, 2025)
+- [AI and women's work](https://www.ilo.org/publications/gen-ai-occupational-segregation-and-gender-equality-world-work): International Labour Organization (2026)
+- [Future of Jobs Report](https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf): World Economic Forum (PDF, 2025)
+- [AI Jobs Barometer](https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html): PwC on job adverts and pay (2026)
+- [Economic Index](https://www.anthropic.com/research/economic-index-march-2026-report): how people use AI at work, from the AI company Anthropic (March 2026)
 
 <sub>Every job has its own source links on the [jobs page](jobs.md), with [notes about the numbers](jobs.md#about-the-numbers). Last checked: 28 December 2026.</sub>
 

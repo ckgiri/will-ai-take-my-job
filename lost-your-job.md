@@ -25,6 +25,8 @@ First, breathe. This happens to good people, and very little has to be decided t
 
 ## India
 
+📎 [All India links in one place](README.md#-india)
+
 India's four new labour codes started on [21 November 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463&reg=48&lang=2). State rules can differ.
 
 | What | The rule |
@@ -44,6 +46,8 @@ India's four new labour codes started on [21 November 2025](https://www.pib.gov.
 **Health insurance.** Office cover often ends on your last day. Before you leave, ask HR and the insurer if you can move to a personal policy and keep your waiting-period credit. Websites disagree on the deadline, so ask early and get the answer in writing.
 
 ## United States
+
+📎 [All US links in one place](README.md#-united-states)
 
 | What | The rule |
 |---|---|
