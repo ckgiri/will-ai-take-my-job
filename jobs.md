@@ -23,7 +23,7 @@
 🟡 [Primary school teacher](#primary-school-teacher) · 🟡 [High school teacher](#high-school-teacher) · 🟢 [Lawyer](#lawyer) · 🟡 [Paralegal](#paralegal)
 
 **🔧 Hands-on work**<br>
-🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer) · 🟢 [Delivery driver](#delivery-driver)
+🟢 [Electrician](#electrician) · 🟢 [Plumber](#plumber) · 🟢 [Truck driver](#truck-driver) · 🟢 [Cook](#cook) · 🟢 [Civil engineer](#civil-engineer) · 🟢 [Delivery driver](#delivery-driver) · 🟢 [Carpenter](#carpenter)
 
 🔴 shrinking · 🟡 slower than average · 🟢 average or faster
 
@@ -547,6 +547,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 👉 **Your next step:** Try an AI note tool your hospital has approved, and check every note.
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
+### Carpenter
+
+**Very little of this job happens on a screen.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +4% | $60,580 | 62,800 | 670 of 785 |
+
+**Why:** About 35,000 more jobs are expected in ten years.
+
+**What research shows:** This job ranks 670 of 785 in the [Microsoft study](https://github.com/microsoft/working-with-ai), so AI chat tools fit very few of its tasks.
+
+- 🤖 **What AI already does:** Helps with quotes, material lists and drawings.
+- 🙋 **What a person still does:** Measures, cuts, fits and fixes in real buildings.
+- 👉 **Your next step:** Learn to read digital plans, and try kitchens or repairs, where every job is different.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Accountant
 

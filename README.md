@@ -1,8 +1,8 @@
-<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 47 jobs, real numbers, and what to do next" width="100%"></h1>
+<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 48 jobs, real numbers, and what to do next" width="100%"></h1>
 
 <p align="center">
   <b>You have probably asked this question late at night. Here is a calm answer, with real numbers.</b><br>
-  47 jobs, what AI already does in each one, what still needs a person, and what to do next.
+  48 jobs, what AI already does in each one, what still needs a person, and what to do next.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 47 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 48 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -72,6 +72,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 | 🟢 [Truck driver](jobs.md#truck-driver) | +4% | $58,640 | 412 |
 | 🟢 [Web developer](jobs.md#web-developer) | +4% | $92,650 | 21 |
 | 🟢 [Doctor](jobs.md#doctor) | +4% | $275,930 | 334 |
+| 🟢 [Carpenter](jobs.md#carpenter) | +4% | $60,580 | 670 |
 | 🟢 [Accountant](jobs.md#accountant) | +5% | $83,680 | 255 |
 | 🟢 [Lawyer](jobs.md#lawyer) | +5% | $159,670 | 286 |
 | 🟢 [Pharmacist](jobs.md#pharmacist) | +5% | $140,910 | 119 |
@@ -98,7 +99,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-**Read more:** [the 47 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 48 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 
