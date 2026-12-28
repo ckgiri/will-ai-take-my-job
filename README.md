@@ -1,8 +1,8 @@
-<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 45 jobs, real numbers, and what to do next" width="100%"></h1>
+<h1 align="center"><img src="assets/banner.svg" alt="Will AI take my job? 46 jobs, real numbers, and what to do next" width="100%"></h1>
 
 <p align="center">
   <b>You have probably asked this question late at night. Here is a calm answer, with real numbers.</b><br>
-  45 jobs, what AI already does in each one, what still needs a person, and what to do next.
+  46 jobs, what AI already does in each one, what still needs a person, and what to do next.
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 45 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
+[Short answer](#the-short-answer) · [Find your job](#find-your-job) · [All 46 jobs](jobs.md) · [What to do now](#what-to-do-now) · [Lost your job?](lost-your-job.md) · [Questions](#questions-people-ask) · [Sources](#sources)
 
 </p>
 
@@ -87,6 +87,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 | 🟢 [Electrician](jobs.md#electrician) | +9% | $63,190 | 371 |
 | 🟢 [Software developer](jobs.md#software-developer) | +10% | $135,980 | 120 |
 | 🟢 [Home care aide](jobs.md#home-care-aide) | +18% | $35,800 | 689 |
+| 🟢 [Therapist or counselor](jobs.md#therapist-or-counselor) | +18% | $59,350 | 290 |
 | 🟢 [Cybersecurity analyst](jobs.md#cybersecurity-analyst) | +21% | $129,180 | 205 |
 | 🟢 [Data scientist](jobs.md#data-scientist) | +35% | $120,230 | 19 |
 
@@ -96,7 +97,7 @@ Click your job to see the details, or [browse by field](jobs.md#find-your-job-by
 
 A forecast is a careful guess, and these are US numbers. Your country may differ.
 
-**Read more:** [the 45 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
+**Read more:** [the 46 jobs, one by one](jobs.md). Each has pay, openings, research, what AI can do, what people still do, and a next step.
 
 ## Your job is not here?
 

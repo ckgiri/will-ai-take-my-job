@@ -17,7 +17,7 @@
 🔴 [Cashier](#cashier) · 🟡 [Shop sales assistant](#shop-sales-assistant) · 🔴 [Customer service agent](#customer-service-agent) · 🔴 [Telemarketer](#telemarketer) · 🟡 [Real estate agent](#real-estate-agent) · 🟢 [Marketing manager](#marketing-manager) · 🟢 [Market research analyst](#market-research-analyst) · 🟡 [Travel agent](#travel-agent)
 
 **🩺 Health and care**<br>
-🟢 [Doctor](#doctor) · 🟢 [Nurse](#nurse) · 🟢 [Pharmacist](#pharmacist) · 🔴 [Medical transcriptionist](#medical-transcriptionist) · 🟢 [Home care aide](#home-care-aide) · 🟢 [Radiologist](#radiologist)
+🟢 [Doctor](#doctor) · 🟢 [Nurse](#nurse) · 🟢 [Pharmacist](#pharmacist) · 🔴 [Medical transcriptionist](#medical-transcriptionist) · 🟢 [Home care aide](#home-care-aide) · 🟢 [Radiologist](#radiologist) · 🟢 [Therapist or counselor](#therapist-or-counselor)
 
 **📚 Teaching and law**<br>
 🟡 [Primary school teacher](#primary-school-teacher) · 🟡 [High school teacher](#high-school-teacher) · 🟢 [Lawyer](#lawyer) · 🟡 [Paralegal](#paralegal)
@@ -817,6 +817,24 @@ The numbers and studies have links. The bold answer at the top and the three lin
 - 👉 **Your next step:** Look for an employer that pays for training toward nursing.
 
 <sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
+
+### Therapist or counselor
+
+**Strong growth. People want to be understood by a person.**
+
+| Forecast | Typical pay | Openings a year | AI use rank |
+|---|---|---|---|
+| 🟢 +18% | $59,350 | 50,500 | 290 of 785 |
+
+**Why:** More people, including young people, are asking for help with mental health and addiction.
+
+**What research shows:** In the [first trial of its kind](https://www.eurekalert.org/news-releases/1078233), with 106 people, an AI chatbot cut symptoms of depression by 51% on average. The researchers still say no AI is ready to do this work alone.
+
+- 🤖 **What AI already does:** Offers exercises, reminders and someone to write to at 3 am.
+- 🙋 **What a person still does:** Builds trust, notices danger and helps in a crisis.
+- 👉 **Your next step:** Get your licence, and learn which AI tools are safe to suggest to clients.
+
+<sub>Job numbers: [US Bureau of Labor Statistics](https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm) · [Back to top](#all-the-jobs-one-by-one)</sub>
 
 ### Cybersecurity analyst
 
