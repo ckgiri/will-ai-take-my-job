@@ -143,47 +143,237 @@ Be careful with expensive "AI-proof career" courses. Nobody can promise that a j
 
 ## Questions people ask
 
-**Which jobs are safest from AI?**
-No job is fully safe. Work with your hands, in changing places, or caring for people is harder for AI to do. Home care, electrical work and plumbing are all growing.
+Click a question to open the answer.
 
-**Should I still learn to code?**
-Yes, if you enjoy it. US developer jobs are expected to grow by 10%. The first job is harder to get than it used to be, so real projects matter more.
+### Will my job be safe?
 
-**Is AI the real reason for my layoff?**
-Maybe. Companies also cut jobs because of costs, weak sales or too much hiring. Your rights usually do not depend on the reason they give in the news.
+<details>
+<summary><b>Which jobs are safest from AI?</b></summary>
 
-**Should I tell my boss that I use AI?**
-Check your company's rules first. Hidden use can get you into trouble, especially with private data.
+No job is fully safe. Three kinds of work are harder for AI to do:
 
-**I am a student. Should I change my course?**
-Do not switch because of one headline. Pick a field you can stay with, learn its AI tools, and get real work experience early.
+- **Work with your hands in changing places**, such as [electrician](jobs.md#electrician) and [plumber](jobs.md#plumber)
+- **Caring for people**, such as [nurse](jobs.md#nurse) and [home care aide](jobs.md#home-care-aide)
+- **Work where a person must take responsibility**, such as [doctor](jobs.md#doctor) and [civil engineer](jobs.md#civil-engineer)
 
-**Will AI also create jobs?**
-Probably yes. Employers asked by the [World Economic Forum](https://www.weforum.org/media/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces) expect 170 million new jobs and 92 million lost jobs worldwide by 2030. AI is only one of the reasons. The new jobs may need different skills, or be in a different place.
+The US expects all six to grow.
 
-**How fast will this happen?**
+</details>
+
+<details>
+<summary><b>Which jobs are most at risk?</b></summary>
+
+In this list, [data entry](jobs.md#data-entry-clerk) (-26%), [telemarketing](jobs.md#telemarketer) (-21%) and [bank tellers](jobs.md#bank-teller) (-13%) have the weakest US forecasts. They share the same pattern: fixed steps, done on a screen, and easy to check. AI is one reason among several. Online banking, for example, started long before it.
+
+</details>
+
+<details>
+<summary><b>My job is red. Should I quit now?</b></summary>
+
+No. Red means fewer jobs over ten years. It does not mean yours ends this year, and even shrinking jobs have openings when people retire. Keep your pay while you learn the next thing. Start with [what to do now](#what-to-do-now).
+
+</details>
+
+<details>
+<summary><b>My job is green. Can I relax?</b></summary>
+
+Not fully. Green means the total number of jobs should grow. Your own tasks can still change a lot. [Software developers](jobs.md#software-developer) are green, yet beginners find it harder to get hired.
+
+</details>
+
+<details>
+<summary><b>How fast will this happen?</b></summary>
+
 Nobody knows. The Stanford researchers say they [do not know](https://digitaleconomy.stanford.edu/news/canariesaug26/) if the trend will speed up, stop or turn around. Be careful with anyone who gives you an exact year.
 
-**What is happening to IT jobs in India?**
-New graduates feel it most. In a [survey of 651 IT firms](https://icrier.org/pdf/AI-and-Jobs.pdf), 55% said they have fewer entry-level staff, and 35% said they have more. Also, 63% want people who know both a business field and AI or data. The study was supported by OpenAI, so keep that in mind.
+</details>
 
-**Are women affected more than men?**
-Their jobs are more exposed. The [UN's labour agency](https://www.ilo.org/publications/gen-ai-occupational-segregation-and-gender-equality-world-work) says 29% of jobs done mostly by women are exposed to AI, compared with 16% of jobs done mostly by men. The main reason is office and paperwork jobs.
+<details>
+<summary><b>Will AI also create jobs?</b></summary>
 
-**Am I too old to learn AI?**
+Probably yes. Employers asked by the [World Economic Forum](https://www.weforum.org/media/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces) expect 170 million new jobs and 92 million lost jobs worldwide by 2030. AI is only one of the reasons. The new jobs may need different skills, or be in a different place.
+
+</details>
+
+### Who is affected most?
+
+<details>
+<summary><b>Is it harder for young people?</b></summary>
+
+Yes, so far. In US jobs where AI can do a lot, employment of people aged 22 to 25 is [about 19% lower](https://digitaleconomy.stanford.edu/news/canariesaug26/) than if it had kept up with other jobs. The authors cannot prove that AI is the cause. Real work helps most: internships, small paid jobs and projects that you can show.
+
+</details>
+
+<details>
+<summary><b>Am I too old to learn AI?</b></summary>
+
 No. The Stanford study finds no gap like the one for young workers among experienced workers. Your knowledge of the work is what makes AI useful, because you can see when it is wrong.
 
-**Do AI skills pay more?**
+</details>
+
+<details>
+<summary><b>Are women affected more than men?</b></summary>
+
+Their jobs are more exposed. The [UN's labour agency](https://www.ilo.org/publications/gen-ai-occupational-segregation-and-gender-equality-world-work) says 29% of jobs done mostly by women are exposed to AI, compared with 16% of jobs done mostly by men. The main reason is office and paperwork jobs.
+
+</details>
+
+<details>
+<summary><b>Is AI the real reason for my layoff?</b></summary>
+
+Maybe. Companies also cut jobs because of costs, weak sales or too much hiring. Your rights usually do not depend on the reason they give in the news. US employers named AI in [about 1 in 5 job cuts](https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf) in 2026. That is what companies say, so the other 4 in 5 had other reasons.
+
+</details>
+
+### Work and jobs in India
+
+<details>
+<summary><b>What is happening to IT jobs in India?</b></summary>
+
+New graduates feel it most. In a [survey of 651 IT firms](https://icrier.org/pdf/AI-and-Jobs.pdf), 55% said they have fewer entry-level staff, and 35% said they have more. Also, 63% want people who know both a business field and AI or data. The study was supported by OpenAI, so keep that in mind. IT hiring in October and November 2026 was [5% lower](https://www.naukri.com/blog/naukri-jobspeak-oct-nov-2026-white-collar-hiring-steady-consumer-durables-auto-growth/) than a year before.
+
+</details>
+
+<details>
+<summary><b>Which areas are hiring in India now?</b></summary>
+
+[Naukri](https://www.naukri.com/blog/naukri-jobspeak-oct-nov-2026-white-collar-hiring-steady-consumer-durables-auto-growth/) compared October and November 2026 with the same months in 2025:
+
+| Growing | Shrinking |
+|---|---|
+| Consumer durables, such as fridges and TVs: +31% | Marketing and communications: -11% |
+| AI roles: +20% | Consumer goods, such as food and soap: -7% |
+| Core engineering: +19% | IT and software: -5% |
+| Car industry: +16% | |
+| Finance and accounting: +11% | |
+
+This covers office jobs on one website, so it is only part of the picture.
+
+</details>
+
+<details>
+<summary><b>How hard is it for young people to find work in India?</b></summary>
+
+Harder than for others. In November 2026, unemployment was 4.7% overall and 14% for people aged 15 to 29, says the [Ministry of Statistics](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&reg=48&lang=2). The survey does not say how much of this is due to AI.
+
+</details>
+
+<details>
+<summary><b>Can my company in India let me go because of AI?</b></summary>
+
+A company can cut a role, but it must follow the law. If the law counts you as a "worker", you should usually get one month of notice, 15 days of pay for each full year, and your final wages within two working days. Managers have fewer of these rights. See [the India section](lost-your-job.md#india) for the rules and the official links.
+
+</details>
+
+### Skills, study and pay
+
+<details>
+<summary><b>Should I still learn to code?</b></summary>
+
+Yes, if you enjoy it. US developer jobs are expected to grow by 10%. The first job is harder to get than it used to be, so real projects matter more. Learn to read, test and fix code as well as write it, because AI now writes a lot of the easy parts.
+
+</details>
+
+<details>
+<summary><b>I am a student. Should I change my course?</b></summary>
+
+Do not switch because of one headline. Pick a field you can stay with, learn its AI tools, and get real work experience early.
+
+</details>
+
+<details>
+<summary><b>Do AI skills pay more?</b></summary>
+
 Often, yes. PwC studied job adverts in 27 countries and found that jobs asking for AI skills offer [62% more on average](https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html). That compares adverts, so one short course will not raise your pay by 62%.
 
-**Where can I learn AI for free?**
+</details>
+
+<details>
+<summary><b>Which AI skill should I learn first?</b></summary>
+
+Use it on your own work. Pick one task you know well, and learn three things:
+
+1. How to explain the task clearly, with an example of a good result.
+2. How to check the answer, because AI can be wrong and sound sure.
+3. What you must never paste in, such as customer data and passwords.
+
+In India, 63% of IT firms want people who [know a field and AI or data](https://icrier.org/pdf/AI-and-Jobs.pdf), so do not drop what you already know.
+
+</details>
+
+<details>
+<summary><b>Where can I learn AI for free?</b></summary>
+
 In India, start with [Skill India Digital](https://www.skillindiadigital.gov.in/free-online-courses/) and [SWAYAM](https://swayam.gov.in/). SWAYAM courses are free, but the exam for a certificate usually costs money. In any country, one real task done well with a free AI tool teaches you more than ten videos.
 
-**A company offered me a job by text message. Is it real?**
-Probably not. The US consumer agency says [honest employers never ask you to pay](https://consumer.ftc.gov/articles/job-scams) to get a job. Fake jobs target people who have just been laid off.
+</details>
 
-**Did AI help to write this page?**
+### At work, and after a layoff
+
+<details>
+<summary><b>Should I tell my boss that I use AI?</b></summary>
+
+Check your company's rules first. Hidden use can get you into trouble, especially with private data. If AI is allowed, show your boss the time you saved and what you did with it.
+
+</details>
+
+<details>
+<summary><b>My company wants me to train an AI on my work. What should I do?</b></summary>
+
+Ask what it is for, and what your role will be afterwards. Write down what you did and what improved, because this is useful experience for your CV. Quietly start [the steps for this month](#what-to-do-now) as well, so you have options.
+
+</details>
+
+<details>
+<summary><b>I have lost my job. What comes first?</b></summary>
+
+Do not sign anything in the meeting. Ask for the reason, your last day and every payment in writing. Then follow [the first-week guide](lost-your-job.md).
+
+</details>
+
+<details>
+<summary><b>A company offered me a job by text message. Is it real?</b></summary>
+
+Probably not. The US consumer agency says [honest employers never ask you to pay](https://consumer.ftc.gov/articles/job-scams) to get a job. Fake jobs target people who have just been laid off. Report it at [cybercrime.gov.in](https://cybercrime.gov.in/) in India, or [reportfraud.ftc.gov](https://reportfraud.ftc.gov/) in the US.
+
+</details>
+
+<details>
+<summary><b>I feel anxious about all this. Is that normal?</b></summary>
+
+Yes. Many people feel it, including people who work in technology. Doing one small thing usually helps more than reading more news. If the worry does not go away, talk to someone. In India, call Tele MANAS on **14416**. In the US, call or text **988**.
+
+</details>
+
+### About this page
+
+<details>
+<summary><b>Why are the forecasts only for the US?</b></summary>
+
+The US publishes a free ten-year forecast for hundreds of single jobs. We found nothing official like it for India. That is why each job also has [its own line about India](jobs.md), with pay and hiring facts where we found them.
+
+</details>
+
+<details>
+<summary><b>What is the AI use rank, and what is it not?</b></summary>
+
+Microsoft studied real chats with its AI tool and scored how well they fit the tasks of 785 jobs. We sorted the scores. A high place means AI is useful in that job. It [does not show](https://www.microsoft.com/en-us/research/blog/applicability-vs-job-displacement-further-notes-on-our-recent-research-on-ai-and-occupations/) which jobs will be replaced.
+
+</details>
+
+<details>
+<summary><b>Why do other websites show very different numbers?</b></summary>
+
+Many of them give a job one "risk score". Such a score often mixes up two things: what AI could do, and what companies will really do. This page shows the forecast and the AI rank side by side, with a link for each.
+
+</details>
+
+<details>
+<summary><b>Did AI help to write this page?</b></summary>
+
 Yes. AI helped with research and drafting. Every number links to its source, so you can check it yourself.
+
+</details>
 
 ## Sources
 
